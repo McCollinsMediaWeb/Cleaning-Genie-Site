@@ -1,0 +1,512 @@
+{
+ "brand": "cleany-genie",
+ "name": "Cleany Genie",
+ "logo": "/brands/cleany-genie/lg_cg.webp",
+ "logoHeight": 30,
+ "amazonStore": "https://www.amazon.ae/stores/page/BFB00D2F-CEBA-4C14-8187-E7AD0C8BA951",
+ "theme": {
+  "accent": "#0A3BA0",
+  "accentDark": "#0F1A5C",
+  "tint": "#F2F4FA",
+  "ink": "#0F1A5C",
+  "body": "#3A4166",
+  "font": "Archivo",
+  "headingWeight": "700",
+  "radius": 8,
+  "buttonShape": "rounded",
+  "maxWidth": 1160
+ },
+ "contact": {
+  "whatsapp": "971589661171",
+  "whatsappDisplay": "+971 58 966 1171",
+  "email": "",
+  "deliveryNote": "All seven emirates"
+ },
+ "nav": {
+  "show": "yes",
+  "sticky": "yes",
+  "cta": "Get pricing",
+  "amazonLabel": "Amazon store"
+ },
+ "footer": {
+  "text": "Cleany Genie. Professional cleaning chemicals, UAE.",
+  "showAmazon": "yes"
+ },
+ "seo": {
+  "title": "Cleany Genie | Professional cleaning chemicals, UAE",
+  "description": "Concentrates, disinfectants and laundry chemicals in 5, 20 and 25 litre sizes for hotels, laundries, facilities companies and site accommodation.",
+  "shareImage": ""
+ },
+ "sections": [
+  {
+   "id": "hero",
+   "type": "hero",
+   "visible": true,
+   "background": "tint",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "text-left",
+   "tagline": "Professional cleaning chemicals",
+   "title": "Professional cleaning chemicals, made for the UAE",
+   "arabic": "",
+   "lede": "Concentrates, disinfectants and laundry chemicals supplied in 5, 20 and 25 litre sizes to hotels, laundries, facilities companies and site accommodation.",
+   "primaryLabel": "Get trade pricing",
+   "secondaryLabel": "Shop on Amazon",
+   "secondaryLink": "https://www.amazon.ae/stores/page/BFB00D2F-CEBA-4C14-8187-E7AD0C8BA951",
+   "imageHeight": 460,
+   "images": [
+    {
+     "src": "/brands/cleany-genie/cg_laundry.webp",
+     "height": 84
+    },
+    {
+     "src": "/brands/cleany-genie/cg_dish.webp",
+     "height": 92
+    },
+    {
+     "src": "/brands/cleany-genie/cg_floor.webp",
+     "height": 80
+    },
+    {
+     "src": "/brands/cleany-genie/cg_abaya.webp",
+     "height": 86
+    }
+   ]
+  },
+  {
+   "id": "facts",
+   "type": "facts",
+   "visible": true,
+   "background": "white",
+   "padding": "compact",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "row",
+   "items": [
+    {
+     "value": "111",
+     "label": "Products in the range"
+    },
+    {
+     "value": "10",
+     "label": "Product categories"
+    },
+    {
+     "value": "25 L",
+     "label": "Largest drum size"
+    },
+    {
+     "value": "7",
+     "label": "Emirates supplied"
+    }
+   ]
+  },
+  {
+   "id": "categories",
+   "type": "categories",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "categories",
+   "menuLabel": "Categories",
+   "layout": "cards",
+   "title": "Ten categories, built around the jobs a building actually has",
+   "subtitle": "Laundry is the deepest part of the range. In this market it is the job that runs every day of the year.",
+   "items": [
+    {
+     "name": "Laundry care",
+     "desc": "29 products",
+     "image": "/brands/cleany-genie/cg_gel.webp",
+     "link": ""
+    },
+    {
+     "name": "General cleaning",
+     "desc": "20 products",
+     "image": "/brands/cleany-genie/cg_apc.webp",
+     "link": ""
+    },
+    {
+     "name": "Personal hygiene",
+     "desc": "12 products",
+     "image": "",
+     "link": ""
+    },
+    {
+     "name": "Floor and degreasers",
+     "desc": "7 products",
+     "image": "/brands/cleany-genie/cg_lemon.webp",
+     "link": ""
+    },
+    {
+     "name": "Kitchen care",
+     "desc": "7 products",
+     "image": "/brands/cleany-genie/cg_dish.webp",
+     "link": ""
+    },
+    {
+     "name": "Disinfectant",
+     "desc": "3 products",
+     "image": "",
+     "link": ""
+    },
+    {
+     "name": "Washroom care",
+     "desc": "2 products",
+     "image": "/brands/cleany-genie/cg_grout.webp",
+     "link": ""
+    },
+    {
+     "name": "Baby",
+     "desc": "4 products",
+     "image": "",
+     "link": ""
+    },
+    {
+     "name": "Garbage bags",
+     "desc": "4 products",
+     "image": "",
+     "link": ""
+    },
+    {
+     "name": "Automotive",
+     "desc": "2 products",
+     "image": "",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "id": "codes",
+   "type": "table",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "anchor": "codes",
+   "title": "Every product carries a code",
+   "subtitle": "Housekeeping and laundry teams order by code, not by label. The prefix tells you what the product is for: M for maintenance and surfaces, D for disinfectants, C for carpet and upholstery, L for laundry.",
+   "rows": [
+    {
+     "code": "M3",
+     "name": "Dishwash liquid",
+     "variant": "Lemon zest",
+     "size": "25 L"
+    },
+    {
+     "code": "M5",
+     "name": "Antibacterial floor cleaner",
+     "variant": "Citrus pine",
+     "size": "25 L / 5 L"
+    },
+    {
+     "code": "M9",
+     "name": "Glass and surface cleaner",
+     "variant": "Streak-free",
+     "size": "5 L"
+    },
+    {
+     "code": "M20",
+     "name": "Toilet cleaner",
+     "variant": "Citrus pine",
+     "size": "5 L"
+    },
+    {
+     "code": "M24",
+     "name": "Fabric softener",
+     "variant": "Pink paradise / French lavender",
+     "size": "25 L"
+    },
+    {
+     "code": "M27",
+     "name": "Abaya shampoo",
+     "variant": "For black fabrics",
+     "size": "25 L"
+    },
+    {
+     "code": "M30",
+     "name": "Sprint flower cleaner deodoriser",
+     "variant": "Concentrate",
+     "size": "20 L / 5 L"
+    },
+    {
+     "code": "D1",
+     "name": "Antiseptic disinfectant",
+     "variant": "Hospital use",
+     "size": "20 L / 5 L"
+    },
+    {
+     "code": "C2",
+     "name": "Carpet shampoo",
+     "variant": "Low foam",
+     "size": "5 L"
+    },
+    {
+     "code": "L12",
+     "name": "Kandoora shampoo",
+     "variant": "For whites",
+     "size": "25 L"
+    }
+   ]
+  },
+  {
+   "id": "range",
+   "type": "products",
+   "visible": true,
+   "background": "tint",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "range",
+   "menuLabel": "Range",
+   "layout": "4",
+   "title": "A selection from the range",
+   "subtitle": "The same chemical is available across the size ladder, so a single villa and a forty-floor tower buy the identical product at the size that suits them.",
+   "linkLabel": "View on Amazon",
+   "cardStyle": "plain",
+   "note": "",
+   "items": [
+    {
+     "name": "Laundry detergent concentrate",
+     "size": "5 L",
+     "code": "M26",
+     "image": "/brands/cleany-genie/cg_laundry.webp",
+     "link": "https://www.amazon.ae/dp/B0B5RQT3NH"
+    },
+    {
+     "name": "Power gel laundry liquid, lavender",
+     "size": "5 L",
+     "code": "",
+     "image": "/brands/cleany-genie/cg_gel.webp",
+     "link": "https://www.amazon.ae/dp/B0CQRP4LMB"
+    },
+    {
+     "name": "Abaya shampoo",
+     "size": "5 L",
+     "code": "M27",
+     "image": "/brands/cleany-genie/cg_abaya.webp",
+     "link": "https://www.amazon.ae/dp/B0B5RPD3CK"
+    },
+    {
+     "name": "Kandoora shampoo",
+     "size": "5 L",
+     "code": "L12",
+     "image": "/brands/cleany-genie/cg_kandoora.webp",
+     "link": "https://www.amazon.ae/dp/B09QJTCP4M"
+    },
+    {
+     "name": "Antibacterial floor cleaner, citrus pine",
+     "size": "5 L",
+     "code": "M5",
+     "image": "/brands/cleany-genie/cg_floor.webp",
+     "link": "https://www.amazon.ae/dp/B09SGN5RDH"
+    },
+    {
+     "name": "Floor cleaner, sunny lemon",
+     "size": "5 L",
+     "code": "",
+     "image": "/brands/cleany-genie/cg_lemon.webp",
+     "link": "https://www.amazon.ae/dp/B08HWXPKKR"
+    },
+    {
+     "name": "Tile and grout cleaner",
+     "size": "5 L",
+     "code": "M21",
+     "image": "/brands/cleany-genie/cg_grout.webp",
+     "link": "https://www.amazon.ae/dp/B08HXVXTKV"
+    },
+    {
+     "name": "Dishwash liquid, lemon",
+     "size": "5 L",
+     "code": "M3",
+     "image": "/brands/cleany-genie/cg_dish.webp",
+     "link": "https://www.amazon.ae/dp/B0B5RTG5DD"
+    },
+    {
+     "name": "All purpose cleaner, crisp lemon",
+     "size": "5 L",
+     "code": "",
+     "image": "/brands/cleany-genie/cg_apc.webp",
+     "link": "https://www.amazon.ae/dp/B08HXRX1CD"
+    },
+    {
+     "name": "All purpose cleaner, lavender pine",
+     "size": "5 L",
+     "code": "M11",
+     "image": "/brands/cleany-genie/cg_glass.webp",
+     "link": "https://www.amazon.ae/dp/B0B5RQ1Q2R"
+    },
+    {
+     "name": "Kitchen maxi roll",
+     "size": "700 g",
+     "code": "",
+     "image": "/brands/cleany-genie/cg_roll.webp",
+     "link": "https://www.amazon.ae/dp/B0C8B5Q5XD"
+    }
+   ]
+  },
+  {
+   "id": "about",
+   "type": "text",
+   "visible": true,
+   "background": "dark",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "about",
+   "menuLabel": "About",
+   "layout": "with-side",
+   "title": "Built for how buildings are actually cleaned here",
+   "body": "Cleany Genie makes cleaning chemicals for the people who clean professionally: housekeeping teams, laundry operators, facilities contractors and the staff who look after labour accommodation.\n\nEverything is sold in working sizes. The smallest format is a 500 ml hand wash; the largest is a 25 litre drum. The concentrates dilute down, so the cost per use stays low on a site that gets through chemical daily.\n\nTwo products in the laundry range exist because of this market specifically. Kandoora and abaya are washed more often than anything else in a UAE household, and a general detergent greys one and dulls the other. L12 and M27 are made for those two garments and nothing else.",
+   "side": [
+    {
+     "label": "Range",
+     "value": "111 products across 10 categories"
+    },
+    {
+     "label": "Sizes",
+     "value": "500 ml, 1 L, 5 L, 20 L and 25 L"
+    },
+    {
+     "label": "Labels",
+     "value": "English and Arabic on every pack"
+    },
+    {
+     "label": "Coding",
+     "value": "M, D, C and L prefixes for reordering"
+    },
+    {
+     "label": "Supply",
+     "value": "All seven emirates"
+    },
+    {
+     "label": "Buyers",
+     "value": "Hotels, laundries, facilities, accommodation"
+    }
+   ]
+  },
+  {
+   "id": "sizes",
+   "type": "facts",
+   "visible": true,
+   "background": "white",
+   "padding": "compact",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "cards",
+   "items": [
+    {
+     "value": "500 ml",
+     "label": "Hand wash, sprays"
+    },
+    {
+     "value": "1 L",
+     "label": "Ironing water"
+    },
+    {
+     "value": "5 L",
+     "label": "Jerrycan"
+    },
+    {
+     "value": "20 L",
+     "label": "Drum"
+    },
+    {
+     "value": "25 L",
+     "label": "Drum"
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "type": "lists",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "trade",
+   "menuLabel": "Trade",
+   "layout": "two-column",
+   "title": "Contract pricing for regular volume",
+   "subtitle": "",
+   "leftTitle": "What trade accounts get",
+   "leftItems": [
+    {
+     "title": "Volume pricing",
+     "text": "Priced against your monthly consumption, not list price."
+    },
+    {
+     "title": "Drum sizes",
+     "text": "20 L and 25 L on the lines you use most."
+    },
+    {
+     "title": "Standing orders",
+     "text": "Fixed monthly delivery so stock does not run out mid-month."
+    }
+   ],
+   "rightTitle": "Support",
+   "rightItems": [
+    {
+     "title": "Dilution guidance",
+     "text": "Ratios per product so teams do not over-pour."
+    },
+    {
+     "title": "Reseller terms",
+     "text": "Separate pricing for distributors and retailers."
+    }
+   ]
+  },
+  {
+   "id": "enquiry",
+   "type": "enquiry",
+   "visible": true,
+   "background": "accent",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "anchor": "enquiry",
+   "layout": "split",
+   "title": "Ask for a quote",
+   "subtitle": "Send the products and monthly quantities you need. We price the drum sizes against them and come back with terms.",
+   "businessTypes": [
+    "Hotel or apartments",
+    "Laundry",
+    "Facilities or cleaning company",
+    "Labour accommodation",
+    "Distributor or reseller",
+    "Other"
+   ],
+   "productOptions": [
+    "Laundry care",
+    "General cleaning",
+    "Personal hygiene",
+    "Floor and degreasers",
+    "Kitchen care",
+    "Disinfectant",
+    "Washroom care",
+    "Garbage bags"
+   ],
+   "volumeUnit": "drums",
+   "buttonLabel": "Send on WhatsApp",
+   "successText": "Thank you. WhatsApp opens in a new tab with your enquiry filled in."
+  },
+  {
+   "id": "amazon",
+   "type": "cta",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "boxed",
+   "title": "Buying smaller quantities?",
+   "subtitle": "Cleany Genie 5 litre packs are on Amazon.ae.",
+   "buttonLabel": "Visit the Amazon store",
+   "buttonLink": "https://www.amazon.ae/stores/page/BFB00D2F-CEBA-4C14-8187-E7AD0C8BA951"
+  }
+ ]
+}
