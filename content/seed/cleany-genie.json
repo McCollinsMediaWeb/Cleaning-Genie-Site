@@ -105,65 +105,66 @@
             "layout": "cards",
             "title": "Ten categories, built around the jobs a building actually has",
             "subtitle": "Laundry is the deepest part of the range. In this market it is the job that runs every day of the year.",
+            "linkLabel": "View products →",
             "items": [
                 {
                     "name": "Laundry care",
-                    "desc": "29 products",
-                    "image": "/brands/cleany-genie-new/banner-1.webp",
-                    "link": ""
-                },
-                {
-                    "name": "General cleaning",
-                    "desc": "20 products",
-                    "image": "/brands/cleany-genie-new/banner-2.webp",
-                    "link": ""
-                },
-                {
-                    "name": "Personal hygiene",
-                    "desc": "12 products",
-                    "image": "/brands/cleany-genie-new/banner-3.webp",
+                    "desc": "Detergent, softener, kandoora and abaya shampoo",
+                    "image": "/brands/cleany-genie-new/laundry-care-banner.webp",
                     "link": ""
                 },
                 {
                     "name": "Floor and degreasers",
-                    "desc": "7 products",
-                    "image": "/brands/cleany-genie-new/banner-4.webp",
+                    "desc": "Floor cleaners, tile and grout, degreasers",
+                    "image": "/brands/cleany-genie-new/floor-degreasers-banner.webp",
                     "link": ""
                 },
                 {
                     "name": "Kitchen care",
-                    "desc": "7 products",
-                    "image": "/brands/cleany-genie-new/banner-5.webp",
-                    "link": ""
-                },
-                {
-                    "name": "Disinfectant",
-                    "desc": "3 products",
-                    "image": "/brands/cleany-genie-new/banner-6.webp",
+                    "desc": "Dishwash, oven degreaser, stainless steel care",
+                    "image": "/brands/cleany-genie-new/kitchen-care-banner.webp",
                     "link": ""
                 },
                 {
                     "name": "Washroom care",
-                    "desc": "2 products",
-                    "image": "/brands/cleany-genie-new/banner-7.webp",
+                    "desc": "Toilet and washroom cleaners",
+                    "image": "/brands/cleany-genie-new/washroom-care-banner.webp",
+                    "link": ""
+                },
+                {
+                    "name": "Disinfectant",
+                    "desc": "Antibacterial and antiseptic disinfectants",
+                    "image": "/brands/cleany-genie-new/disinfectant-banner.webp",
+                    "link": ""
+                },
+                {
+                    "name": "General cleaning",
+                    "desc": "All purpose and glass cleaners",
+                    "image": "/brands/cleany-genie-new/general-cleaning-banner.webp",
+                    "link": ""
+                },
+                {
+                    "name": "Personal hygiene",
+                    "desc": "Hand soap and hand wash",
+                    "image": "/brands/cleany-genie-new/personal-hygiene-banner.webp",
                     "link": ""
                 },
                 {
                     "name": "Baby",
-                    "desc": "4 products",
-                    "image": "/brands/cleany-genie-new/banner-8.webp",
+                    "desc": "Baby laundry detergent and softener",
+                    "image": "/brands/cleany-genie-new/baby-banner.webp",
                     "link": ""
                 },
                 {
-                    "name": "Garbage bags",
-                    "desc": "4 products",
-                    "image": "/brands/cleany-genie-new/banner-9.webp",
+                    "name": "Drain care",
+                    "desc": "Drain opener gel, liquid and powder",
+                    "image": "/brands/cleany-genie-new/drain-care-banner.webp",
                     "link": ""
                 },
                 {
                     "name": "Automotive",
-                    "desc": "2 products",
-                    "image": "/brands/cleany-genie-new/banner-10.webp",
+                    "desc": "Car wash shampoo",
+                    "image": "/brands/cleany-genie-new/automotive-banner.webp",
                     "link": ""
                 }
             ]

@@ -88,20 +88,30 @@ function Facts({ s }) {
   );
 }
 
-function Categories({ s }) {
+function Categories({ s, rangeId }) {
+  const linkLabel = s.linkLabel;
   return (
     <div className="wrap">
       <Head s={s} />
       <div className={`cg cg-${s.layout || 'cards'}`}>
         {(s.items || []).map((c, i) => {
+          const href = c.link || (linkLabel && rangeId ? `#${rangeId}` : '');
+          const external = href && !href.startsWith('#');
           const inner = (
             <>
-              {s.layout !== 'text' ? (c.image ? <img src={c.image} alt="" loading="lazy" /> : <span className="ph" aria-hidden="true">{(c.name || '').slice(0, 1)}</span>) : null}
-              <div><b>{c.name}</b>{c.desc ? <span>{c.desc}</span> : null}</div>
+              {s.layout !== 'text' ? (
+                c.image ? <div className="cat-img"><img src={c.image} alt={c.name || ''} loading="lazy" /></div>
+                  : <span className="ph" aria-hidden="true">{(c.name || '').slice(0, 1)}</span>
+              ) : null}
+              <div className="cat-b">
+                <b>{c.name}</b>
+                {c.desc ? <span>{c.desc}</span> : null}
+                {linkLabel ? <em>{linkLabel}</em> : null}
+              </div>
             </>
           );
-          return c.link ? (
-            <a className="cat" key={i} href={c.link} target="_blank" rel="noopener">{inner}</a>
+          return href ? (
+            <a className="cat" key={i} href={href} target={external ? '_blank' : undefined} rel={external ? 'noopener' : undefined}>{inner}</a>
           ) : (
             <div className="cat" key={i}>{inner}</div>
           );
@@ -230,6 +240,8 @@ export default function Site({ site, preview = false }) {
   const sections = (site.sections || []).filter((s) => s.visible !== false);
   const enq = sections.find((s) => s.type === 'enquiry');
   const enquiryId = enq ? enq.anchor || enq.id : 'enquiry';
+  const rng = sections.find((s) => s.type === 'products');
+  const rangeId = rng ? rng.anchor || rng.id : '';
   const menu = sections.filter((s) => yes(s.inMenu, false) && s.anchor);
   const nav = site.nav || {};
   return (
@@ -259,7 +271,7 @@ export default function Site({ site, preview = false }) {
           const heroMod = isFullHero ? ' t-hero-full' : isSingleHero ? ' t-hero-banner' : '';
           return (
             <section key={s.id} id={s.anchor || s.id} className={`band t-${s.type}${heroMod} bg-${s.background || 'white'} pad-${s.padding || 'normal'}`}>
-              <C s={s} site={site} enquiryId={enquiryId} />
+              <C s={s} site={site} enquiryId={enquiryId} rangeId={rangeId} />
             </section>
           );
         })}
