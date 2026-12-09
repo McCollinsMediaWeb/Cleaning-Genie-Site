@@ -20,22 +20,44 @@ function Head({ s }) {
 
 function Hero({ s, site, enquiryId }) {
   const imgs = (s.images || []).filter((i) => i && i.src);
-  const showImgs = s.layout !== 'text-only' && imgs.length > 0;
+  const desktopBanner = s.bannerDesktop || imgs[0]?.src || s.bannerMobile;
+  const mobileBanner = s.bannerMobile || desktopBanner;
+  const isFullBanner = s.layout === 'full-banner' && (desktopBanner || mobileBanner);
+  const showImgs = !isFullBanner && s.layout !== 'text-only' && imgs.length > 0;
   const isSingle = showImgs && imgs.length === 1;
-  return (
-    <div className={`wrap hero hero-${s.layout || 'text-left'}${isSingle ? ' hero-single' : ''}`}>
-      <div className="ht">
-        {s.tagline ? <p className="tag">{s.tagline}</p> : null}
-        <h1>{s.title}</h1>
-        {s.arabic ? <p className="ar" lang="ar" dir="rtl">{s.arabic}</p> : null}
-        {s.lede ? <p className="sub lede">{s.lede}</p> : null}
-        <div className="btns">
-          {s.primaryLabel ? <a className="btn btn-a" href={`#${enquiryId}`}>{s.primaryLabel}</a> : null}
-          {s.secondaryLabel ? (
-            <a className="btn btn-o" href={s.secondaryLink || site.amazonStore || '#'} target="_blank" rel="noopener">{s.secondaryLabel}</a>
-          ) : null}
+
+  const textBlock = (
+    <div className="ht">
+      {s.tagline ? <p className="tag">{s.tagline}</p> : null}
+      <h1>{s.title}</h1>
+      {s.arabic ? <p className="ar" lang="ar" dir="rtl">{s.arabic}</p> : null}
+      {s.lede ? <p className="sub lede">{s.lede}</p> : null}
+      <div className="btns">
+        {s.primaryLabel ? <a className="btn btn-a" href={`#${enquiryId}`}>{s.primaryLabel}</a> : null}
+        {s.secondaryLabel ? (
+          <a className="btn btn-o" href={s.secondaryLink || site.amazonStore || '#'} target="_blank" rel="noopener">{s.secondaryLabel}</a>
+        ) : null}
+      </div>
+    </div>
+  );
+
+  if (isFullBanner) {
+    return (
+      <div className="hero-full">
+        <div className="wrap hero-full-wrap">{textBlock}</div>
+        <div className="hero-full-media">
+          <picture>
+            {desktopBanner ? <source media="(min-width: 900px)" srcSet={desktopBanner} /> : null}
+            <img src={mobileBanner} alt={s.title || site.name || ''} />
+          </picture>
         </div>
       </div>
+    );
+  }
+
+  return (
+    <div className={`wrap hero hero-${s.layout || 'text-left'}${isSingle ? ' hero-single' : ''}`}>
+      {textBlock}
       {isSingle ? (
         <div className="hero-banner" style={{ '--hero-h': `${Number(s.imageHeight) || 440}px` }}>
           <img src={imgs[0].src} alt={s.title || site.name || ''} />
@@ -231,9 +253,12 @@ export default function Site({ site, preview = false }) {
         {sections.map((s) => {
           const C = RENDER[s.type];
           if (!C) return null;
-          const isSingleHero = s.type === 'hero' && s.layout !== 'text-only' && (s.images || []).filter((i) => i && i.src).length === 1;
+          const imgs = (s.images || []).filter((i) => i && i.src);
+          const isFullHero = s.type === 'hero' && s.layout === 'full-banner' && (s.bannerDesktop || s.bannerMobile || imgs.length > 0);
+          const isSingleHero = !isFullHero && s.type === 'hero' && s.layout !== 'text-only' && imgs.length === 1;
+          const heroMod = isFullHero ? ' t-hero-full' : isSingleHero ? ' t-hero-banner' : '';
           return (
-            <section key={s.id} id={s.anchor || s.id} className={`band t-${s.type}${isSingleHero ? ' t-hero-banner' : ''} bg-${s.background || 'white'} pad-${s.padding || 'normal'}`}>
+            <section key={s.id} id={s.anchor || s.id} className={`band t-${s.type}${heroMod} bg-${s.background || 'white'} pad-${s.padding || 'normal'}`}>
               <C s={s} site={site} enquiryId={enquiryId} />
             </section>
           );

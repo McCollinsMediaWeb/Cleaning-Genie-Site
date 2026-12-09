@@ -46,7 +46,7 @@
             "padding": "normal",
             "align": "left",
             "inMenu": "no",
-            "layout": "text-left",
+            "layout": "full-banner",
             "tagline": "Professional cleaning chemicals",
             "title": "Professional cleaning chemicals, made for the UAE",
             "arabic": "",
@@ -54,10 +54,12 @@
             "primaryLabel": "Get trade pricing",
             "secondaryLabel": "Shop on Amazon",
             "secondaryLink": "https://www.amazon.ae/stores/page/BFB00D2F-CEBA-4C14-8187-E7AD0C8BA951",
+            "bannerDesktop": "/brands/cleany-genie-new/main-banner-desktop.webp",
+            "bannerMobile": "/brands/cleany-genie-new/main-banner-mobile.jpg",
             "imageHeight": 560,
             "images": [
                 {
-                    "src": "/brands/cleany-genie-new/main-banner.webp",
+                    "src": "/brands/cleany-genie-new/main-banner-desktop.webp",
                     "height": 100
                 }
             ]
