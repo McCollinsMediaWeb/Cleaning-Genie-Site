@@ -474,7 +474,7 @@ body {
   height: auto
 }
 
-@media(min-width:900px) {
+@media(min-width:1024px) {
   .site .hero-full {
     position: relative;
     display: flex;
@@ -487,42 +487,42 @@ body {
     z-index: 2;
     max-width: none;
     margin: 0;
-    padding: clamp(20px, 2.5vw, 48px) 0 clamp(20px, 2.5vw, 48px) max(4vw, 28px);
+    padding: clamp(16px, 2.2vw, 44px) 0 clamp(16px, 2.2vw, 44px) max(3vw, 24px);
     display: flex;
     align-items: center
   }
 
   .site .hero-full-wrap .ht {
-    max-width: min(26.5vw, 500px);
+    max-width: min(28vw, 538px);
     padding-bottom: 0
   }
 
   .site .hero-full .tag {
-    font-size: clamp(12px, 1vw, 16px);
-    margin-bottom: clamp(6px, .8vw, 14px)
+    font-size: clamp(13px, 1.15vw, 18px);
+    margin-bottom: clamp(4px, .6vw, 12px)
   }
 
   .site .hero-full h1 {
-    font-size: clamp(20px, 2.3vw, 44px);
-    line-height: 1.08
+    font-size: clamp(24px, 2.55vw, 48px);
+    line-height: 1.06
   }
 
   .site .hero-full-wrap .lede {
-    margin-top: clamp(8px, .9vw, 14px);
-    font-size: clamp(12px, 1.05vw, 17px);
-    line-height: 1.48;
-    max-width: 40ch
+    margin-top: clamp(8px, .8vw, 14px);
+    font-size: clamp(13px, 1.1vw, 18px);
+    line-height: 1.42;
+    max-width: 44ch
   }
 
   .site .hero-full .btns {
-    margin-top: clamp(14px, 1.5vw, 26px);
-    gap: 10px
+    margin-top: clamp(12px, 1.3vw, 24px);
+    gap: 8px 10px
   }
 
   .site .hero-full .btn {
     min-height: clamp(38px, 3vw, 48px);
     padding: 0 clamp(14px, 1.4vw, 24px);
-    font-size: clamp(13px, .95vw, 15px)
+    font-size: clamp(13px, 1vw, 15.5px)
   }
 
   .site .hero-full-media {

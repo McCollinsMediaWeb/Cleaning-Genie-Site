@@ -47,7 +47,7 @@ function Hero({ s, site, enquiryId }) {
         <div className="wrap hero-full-wrap">{textBlock}</div>
         <div className="hero-full-media">
           <picture>
-            {desktopBanner ? <source media="(min-width: 900px)" srcSet={desktopBanner} /> : null}
+            {desktopBanner ? <source media="(min-width: 1024px)" srcSet={desktopBanner} /> : null}
             <img src={mobileBanner} alt={s.title || site.name || ''} />
           </picture>
         </div>
