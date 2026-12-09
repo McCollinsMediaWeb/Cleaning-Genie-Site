@@ -21,8 +21,9 @@ function Head({ s }) {
 function Hero({ s, site, enquiryId }) {
   const imgs = (s.images || []).filter((i) => i && i.src);
   const showImgs = s.layout !== 'text-only' && imgs.length > 0;
+  const isSingle = showImgs && imgs.length === 1;
   return (
-    <div className={`wrap hero hero-${s.layout || 'text-left'}`}>
+    <div className={`wrap hero hero-${s.layout || 'text-left'}${isSingle ? ' hero-single' : ''}`}>
       <div className="ht">
         {s.tagline ? <p className="tag">{s.tagline}</p> : null}
         <h1>{s.title}</h1>
@@ -35,7 +36,11 @@ function Hero({ s, site, enquiryId }) {
           ) : null}
         </div>
       </div>
-      {showImgs ? (
+      {isSingle ? (
+        <div className="hero-banner" style={{ '--hero-h': `${Number(s.imageHeight) || 440}px` }}>
+          <img src={imgs[0].src} alt={s.title || site.name || ''} />
+        </div>
+      ) : showImgs ? (
         <div className="shelf" style={{ height: `clamp(240px, 36vw, ${Number(s.imageHeight) || 440}px)` }}>
           {imgs.map((im, i) => (
             <div className="hs" key={i} style={{ height: `${Number(im.height) || 80}%` }}>
@@ -226,8 +231,9 @@ export default function Site({ site, preview = false }) {
         {sections.map((s) => {
           const C = RENDER[s.type];
           if (!C) return null;
+          const isSingleHero = s.type === 'hero' && s.layout !== 'text-only' && (s.images || []).filter((i) => i && i.src).length === 1;
           return (
-            <section key={s.id} id={s.anchor || s.id} className={`band t-${s.type} bg-${s.background || 'white'} pad-${s.padding || 'normal'}`}>
+            <section key={s.id} id={s.anchor || s.id} className={`band t-${s.type}${isSingleHero ? ' t-hero-banner' : ''} bg-${s.background || 'white'} pad-${s.padding || 'normal'}`}>
               <C s={s} site={site} enquiryId={enquiryId} />
             </section>
           );

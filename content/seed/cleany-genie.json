@@ -54,23 +54,11 @@
             "primaryLabel": "Get trade pricing",
             "secondaryLabel": "Shop on Amazon",
             "secondaryLink": "https://www.amazon.ae/stores/page/BFB00D2F-CEBA-4C14-8187-E7AD0C8BA951",
-            "imageHeight": 460,
+            "imageHeight": 560,
             "images": [
                 {
-                    "src": "/brands/cleany-genie/cg_laundry.webp",
-                    "height": 84
-                },
-                {
-                    "src": "/brands/cleany-genie/cg_dish.webp",
-                    "height": 92
-                },
-                {
-                    "src": "/brands/cleany-genie/cg_floor.webp",
-                    "height": 80
-                },
-                {
-                    "src": "/brands/cleany-genie/cg_abaya.webp",
-                    "height": 86
+                    "src": "/brands/cleany-genie-new/main-banner.webp",
+                    "height": 100
                 }
             ]
         },
