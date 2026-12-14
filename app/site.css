@@ -76,7 +76,7 @@ body {
 }
 
 .site .head {
-  margin-bottom: 36px
+  margin-bottom: clamp(22px, 2.6vw, 32px)
 }
 
 .site .head.center {
@@ -90,15 +90,24 @@ body {
 
 /* section backgrounds and spacing */
 .site .band.pad-compact {
-  padding: clamp(32px, 4vw, 56px) 0
+  padding: clamp(28px, 3.5vw, 44px) 0
 }
 
 .site .band.pad-normal {
-  padding: clamp(56px, 7vw, 104px) 0
+  padding: clamp(44px, 5vw, 72px) 0
 }
 
 .site .band.pad-spacious {
-  padding: clamp(80px, 10vw, 150px) 0
+  padding: clamp(64px, 7.5vw, 108px) 0
+}
+
+.site .band.bg-white:not(.t-facts):not(.t-hero)+.band.bg-white,
+.site .band.bg-tint:not(.t-facts):not(.t-hero)+.band.bg-tint,
+.site .band.bg-dark:not(.t-facts):not(.t-hero)+.band.bg-dark,
+.site .band.bg-accent:not(.t-facts):not(.t-hero)+.band.bg-accent,
+.site .band.t-facts.bg-white:has(.facts-cards)+.band.bg-white,
+.site .band.t-facts.bg-tint:has(.facts-cards)+.band.bg-tint {
+  padding-top: 0
 }
 
 .site .bg-white {
@@ -563,7 +572,7 @@ body {
 
 .site .facts-cards {
   gap: 12px;
-  padding: 24px 0
+  padding: clamp(36px, 4.5vw, 56px) 0
 }
 
 .site .facts-cards div {
