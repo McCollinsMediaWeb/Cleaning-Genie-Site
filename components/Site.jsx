@@ -226,7 +226,41 @@ function Enquiry({ s, site }) {
   );
 }
 
-const RENDER = { hero: Hero, facts: Facts, categories: Categories, products: Products, lists: Lists, text: Text, table: Table, cta: Cta, enquiry: Enquiry };
+function Refill({ s }) {
+  const desktop = s.bannerDesktop || s.bannerMobile;
+  const mobile = s.bannerMobile || s.bannerDesktop;
+  return (
+    <div className="wrap refill">
+      {s.title ? <h2 className="refill-h">{s.title}</h2> : null}
+      {s.subtitle ? <p className="sub">{s.subtitle}</p> : null}
+      {desktop || mobile ? (
+        <div className="refill-banner">
+          <picture>
+            {desktop ? <source media="(min-width: 768px)" srcSet={desktop} /> : null}
+            <img src={mobile} alt={s.title || 'Refill station'} loading="lazy" />
+          </picture>
+        </div>
+      ) : null}
+      {(s.items || []).length > 0 ? (
+        <div className="refill-grid">
+          {s.items.map((loc, i) => (
+            <div className="refill-card" key={i}>
+              {loc.title ? <h3>{loc.title}</h3> : null}
+              {loc.text ? <p>{loc.text}</p> : null}
+              {loc.buttonLabel ? (
+                <a className="btn btn-o" href={loc.buttonLink || '#'} target={loc.buttonLink ? '_blank' : undefined} rel={loc.buttonLink ? 'noopener' : undefined}>
+                  {loc.buttonLabel}
+                </a>
+              ) : null}
+            </div>
+          ))}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+const RENDER = { hero: Hero, facts: Facts, categories: Categories, products: Products, lists: Lists, text: Text, table: Table, cta: Cta, enquiry: Enquiry, refill: Refill };
 
 export default function Site({ site, preview = false }) {
   const t = site.theme || {};
