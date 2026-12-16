@@ -1,5 +1,7 @@
 import BannerSlider from './BannerSlider';
+import CategoryLink from './CategoryLink';
 import EnquiryForm from './EnquiryForm';
+import MobileNav from './MobileNav';
 import Parallax from './Parallax';
 import ProductFilterGrid from './ProductFilterGrid';
 
@@ -13,7 +15,7 @@ function fontHref(font) {
 function Head({ s }) {
   if (!s.title && !s.subtitle) return null;
   return (
-    <div className={`head ${s.align === 'center' ? 'center' : ''}`}>
+    <div className={`head ${s.align === 'center' ? 'center' : ''}`} data-reveal="">
       {s.title ? <h2>{s.title}</h2> : null}
       {s.subtitle ? <p className="sub">{s.subtitle}</p> : null}
     </div>
@@ -49,8 +51,15 @@ function Hero({ s, site, enquiryId }) {
         <div className="wrap hero-full-wrap">{textBlock}</div>
         <div className="hero-full-media">
           <picture>
-            {desktopBanner ? <source media="(min-width: 1024px)" srcSet={desktopBanner} /> : null}
-            <img src={mobileBanner} alt={s.title || site.name || ''} />
+            {desktopBanner ? <source media="(min-width: 1024px)" srcSet={desktopBanner} width="1920" height="650" /> : null}
+            <img
+              src={mobileBanner}
+              alt={s.title || site.name || ''}
+              width="800"
+              height="667"
+              fetchPriority="high"
+              decoding="async"
+            />
           </picture>
         </div>
       </div>
@@ -79,13 +88,25 @@ function Hero({ s, site, enquiryId }) {
 }
 
 function Facts({ s }) {
+  const isRow = (s.layout || 'row') === 'row';
   return (
     <div className="wrap">
       <div className={`facts facts-${s.layout || 'row'}`}>
-        {(s.items || []).map((f, i) => (
-          <div key={i}><b>{f.value}</b><span>{f.label}</span></div>
-        ))}
+        {(s.items || []).map((f, i) => {
+          const m = isRow ? String(f.value || '').match(/^([^0-9]*)(\d+)(.*)$/) : null;
+          return (
+            <div key={i} data-reveal="" style={{ '--rd': `${Math.min(i, 5) * 60}ms` }}>
+              {m ? (
+                <b data-count={m[2]} data-prefix={m[1]} data-suffix={m[3]}>{f.value}</b>
+              ) : (
+                <b>{f.value}</b>
+              )}
+              <span>{f.label}</span>
+            </div>
+          );
+        })}
       </div>
+      {s.proofNote ? <p className="facts-note" data-reveal="">{s.proofNote}</p> : null}
     </div>
   );
 }
@@ -97,13 +118,19 @@ function Categories({ s, rangeId }) {
       <Head s={s} />
       <div className={`cg cg-${s.layout || 'cards'}`}>
         {(s.items || []).map((c, i) => {
-          const href = c.link || (linkLabel && rangeId ? `#${rangeId}` : '');
-          const external = href && !href.startsWith('#');
+          const filterCat = c.filterCategory || '';
+          const href = c.link || (filterCat && rangeId ? `?cat=${encodeURIComponent(filterCat)}#${rangeId}` : linkLabel && rangeId ? `#${rangeId}` : '');
+          const external = href && !href.startsWith('#') && !href.startsWith('?');
           const inner = (
             <>
               {s.layout !== 'text' ? (
-                c.image ? <div className="cat-img"><img src={c.image} alt={c.name || ''} loading="lazy" /></div>
-                  : <span className="ph" aria-hidden="true">{(c.name || '').slice(0, 1)}</span>
+                c.image ? (
+                  <div className="cat-img">
+                    <img src={c.image} alt={c.name || ''} width="800" height="600" loading="lazy" decoding="async" />
+                  </div>
+                ) : (
+                  <span className="ph" aria-hidden="true">{(c.name || '').slice(0, 1)}</span>
+                )
               ) : null}
               <div className="cat-b">
                 <b>{c.name}</b>
@@ -112,10 +139,17 @@ function Categories({ s, rangeId }) {
               </div>
             </>
           );
-          return href ? (
-            <a className="cat" key={i} href={href} target={external ? '_blank' : undefined} rel={external ? 'noopener' : undefined}>{inner}</a>
-          ) : (
-            <div className="cat" key={i}>{inner}</div>
+          return (
+            <CategoryLink
+              key={i}
+              href={href}
+              external={external}
+              filterCategory={c.link ? '' : filterCat}
+              rangeId={rangeId}
+              index={i}
+            >
+              {inner}
+            </CategoryLink>
           );
         })}
       </div>
@@ -142,7 +176,7 @@ function Lists({ s }) {
   const L = (items) => (
     <ul className="ls">
       {(items || []).map((it, i) => (
-        <li key={i}><b>{it.title}</b>{it.text ? <span>{it.text}</span> : null}</li>
+        <li key={i} data-reveal="" style={{ '--rd': `${Math.min(i, 6) * 50}ms` }}><b>{it.title}</b>{it.text ? <span>{it.text}</span> : null}</li>
       ))}
     </ul>
   );
@@ -164,9 +198,9 @@ function Text({ s }) {
     <div className="wrap">
       <Head s={{ ...s, subtitle: '' }} />
       <div className={`txt ${side ? 'txt-side' : ''}`}>
-        <div className="prose">{paras.map((p, i) => <p key={i}>{p}</p>)}</div>
+        <div className="prose" data-reveal="">{paras.map((p, i) => <p key={i}>{p}</p>)}</div>
         {side ? (
-          <dl className="side">
+          <dl className="side" data-reveal="" style={{ '--rd': '80ms' }}>
             {s.side.map((r, i) => (<div key={i}><dt>{r.label}</dt><dd>{r.value}</dd></div>))}
           </dl>
         ) : null}
@@ -179,7 +213,7 @@ function Table({ s }) {
   return (
     <div className="wrap">
       <Head s={s} />
-      <div className="tbl">
+      <div className="tbl" data-reveal="">
         {(s.rows || []).map((r, i) => (
           <div className="tr" key={i}>
             <span className="tc">{r.code}</span>
@@ -194,12 +228,21 @@ function Table({ s }) {
 }
 
 function Cta({ s, site }) {
+  const href = s.buttonLink || site.amazonStore || '#';
+  const external = href.startsWith('http');
   return (
     <div className="wrap">
-      <div className={`cta cta-${s.layout || 'boxed'}`}>
+      <div className={`cta cta-${s.layout || 'boxed'}`} data-reveal="">
         <div>{s.title ? <h2>{s.title}</h2> : null}{s.subtitle ? <p className="sub">{s.subtitle}</p> : null}</div>
         {s.buttonLabel ? (
-          <a className="btn btn-a" href={s.buttonLink || site.amazonStore || '#'} target="_blank" rel="noopener">{s.buttonLabel}</a>
+          <a
+            className="btn btn-a"
+            href={href}
+            target={external ? '_blank' : undefined}
+            rel={external ? 'noopener' : undefined}
+          >
+            {s.buttonLabel}
+          </a>
         ) : null}
       </div>
     </div>
@@ -209,7 +252,7 @@ function Cta({ s, site }) {
 function Enquiry({ s, site }) {
   return (
     <div className={`wrap enq enq-${s.layout || 'split'}`}>
-      <div>
+      <div data-reveal="">
         <h2>{s.title}</h2>
         {s.subtitle ? <p className="sub">{s.subtitle}</p> : null}
         <div className="contact">
@@ -218,7 +261,9 @@ function Enquiry({ s, site }) {
           {site.contact?.deliveryNote ? <div><b>Delivery</b><span>{site.contact.deliveryNote}</span></div> : null}
         </div>
       </div>
-      <EnquiryForm brand={site.brand} brandName={site.name} whatsapp={site.contact?.whatsapp} section={s} />
+      <div data-reveal="" style={{ '--rd': '80ms' }}>
+        <EnquiryForm brand={site.brand} brandName={site.name} whatsapp={site.contact?.whatsapp} section={s} />
+      </div>
     </div>
   );
 }
@@ -259,7 +304,7 @@ function Refill({ s }) {
 
 function Banners({ s, enquiryId }) {
   return (
-    <div className="wrap">
+    <div className="wrap" data-reveal="">
       <BannerSlider slides={s.items} enquiryId={enquiryId} layout={s.layout} />
     </div>
   );
@@ -283,19 +328,39 @@ export default function Site({ site, preview = false }) {
   const rangeId = rng ? rng.anchor || rng.id : '';
   const menu = sections.filter((s) => yes(s.inMenu, false) && s.anchor);
   const nav = site.nav || {};
+  const bar = site.announcement;
   return (
     <div className="site" style={style}>
       <link rel="stylesheet" href={fontHref(t.font)} />
+      {bar && yes(bar.enabled, false) && bar.text ? (
+        <div className="promo-bar">
+          <div className="wrap promo-in">
+            <span>{bar.text}</span>
+            {bar.linkLabel && bar.link ? (
+              <a href={bar.link} target={bar.link.startsWith('http') ? '_blank' : undefined} rel={bar.link.startsWith('http') ? 'noopener' : undefined}>
+                {bar.linkLabel} →
+              </a>
+            ) : null}
+          </div>
+        </div>
+      ) : null}
       {yes(nav.show) ? (
         <nav className={`nav ${yes(nav.sticky) ? 'sticky' : ''}`}>
           <div className="wrap nv">
             <a href="#top" aria-label={site.name}>
-              {site.logo ? <img src={site.logo} alt={site.name} style={{ height: `${site.logoHeight || 36}px` }} /> : <b className="wordmark">{site.name}</b>}
+              {site.logo ? <img src={site.logo} alt={site.name} width="400" height="66" style={{ height: `${site.logoHeight || 36}px` }} /> : <b className="wordmark">{site.name}</b>}
             </a>
             <div className="nl">
               {menu.map((m) => (<a key={m.id} href={`#${m.anchor}`}>{m.menuLabel || m.title || m.anchor}</a>))}
               {nav.amazonLabel && site.amazonStore ? <a href={site.amazonStore} target="_blank" rel="noopener">{nav.amazonLabel}</a> : null}
               {nav.cta ? <a className="btn btn-a" href={`#${enquiryId}`}>{nav.cta}</a> : null}
+              <MobileNav
+                menu={menu}
+                amazonLabel={nav.amazonLabel}
+                amazonStore={site.amazonStore}
+                ctaLabel={nav.cta}
+                enquiryId={enquiryId}
+              />
             </div>
           </div>
         </nav>

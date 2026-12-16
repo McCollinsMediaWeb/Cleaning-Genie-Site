@@ -28,6 +28,12 @@
         "cta": "Get pricing",
         "amazonLabel": "Amazon store"
     },
+    "announcement": {
+        "enabled": true,
+        "text": "Supplying all 7 emirates · 5 L, 20 L & 25 L sizes · Order by code on WhatsApp",
+        "linkLabel": "Get pricing",
+        "link": "#enquiry"
+    },
     "footer": {
         "text": "Cleany Genie. Professional cleaning chemicals, UAE.",
         "showAmazon": "yes"
@@ -35,7 +41,7 @@
     "seo": {
         "title": "Cleany Genie | Professional cleaning chemicals, UAE",
         "description": "Concentrates, disinfectants and laundry chemicals in 5, 20 and 25 litre sizes for hotels, laundries, facilities companies and site accommodation.",
-        "shareImage": ""
+        "shareImage": "/brands/cleany-genie/hero-banner-desktop.webp"
     },
     "sections": [
         {
@@ -73,6 +79,7 @@
             "align": "left",
             "inMenu": "no",
             "layout": "row",
+            "proofNote": "English & Arabic labels · GMP manufactured in UAE · Direct from factory",
             "items": [
                 {
                     "value": "111",
@@ -151,60 +158,70 @@
                     "name": "Laundry care",
                     "desc": "Detergent, softener, kandoora and abaya shampoo",
                     "image": "/brands/cleany-genie-new/laundry-care-banner.webp",
+                    "filterCategory": "Laundry",
                     "link": ""
                 },
                 {
                     "name": "Floor and degreasers",
                     "desc": "Floor cleaners, tile and grout, degreasers",
                     "image": "/brands/cleany-genie-new/floor-degreasers-banner.webp",
+                    "filterCategory": "Floors",
                     "link": ""
                 },
                 {
                     "name": "Kitchen care",
                     "desc": "Dishwash, oven degreaser, stainless steel care",
                     "image": "/brands/cleany-genie-new/kitchen-care-banner.webp",
+                    "filterCategory": "Kitchen",
                     "link": ""
                 },
                 {
                     "name": "Washroom care",
                     "desc": "Toilet and washroom cleaners",
                     "image": "/brands/cleany-genie-new/washroom-care-banner.webp",
+                    "filterCategory": "Washroom",
                     "link": ""
                 },
                 {
                     "name": "Disinfectant",
                     "desc": "Antibacterial and antiseptic disinfectants",
                     "image": "/brands/cleany-genie-new/disinfectant-banner.webp",
+                    "filterCategory": "Disinfectant",
                     "link": ""
                 },
                 {
                     "name": "General cleaning",
                     "desc": "All purpose and glass cleaners",
                     "image": "/brands/cleany-genie-new/general-cleaning-banner.webp",
+                    "filterCategory": "Surfaces",
                     "link": ""
                 },
                 {
                     "name": "Personal hygiene",
                     "desc": "Hand soap and hand wash",
                     "image": "/brands/cleany-genie-new/personal-hygiene-banner.webp",
+                    "filterCategory": "Hand care",
                     "link": ""
                 },
                 {
                     "name": "Baby",
                     "desc": "Baby laundry detergent and softener",
                     "image": "/brands/cleany-genie-new/baby-banner.webp",
+                    "filterCategory": "Baby",
                     "link": ""
                 },
                 {
                     "name": "Drain care",
                     "desc": "Drain opener gel, liquid and powder",
                     "image": "/brands/cleany-genie-new/drain-care-banner.webp",
+                    "filterCategory": "Drain care",
                     "link": ""
                 },
                 {
                     "name": "Automotive",
                     "desc": "Car wash shampoo",
                     "image": "/brands/cleany-genie-new/automotive-banner.webp",
+                    "filterCategory": "Car care",
                     "link": ""
                 }
             ]
@@ -336,6 +353,20 @@
                     "size": "25 L / 5 L"
                 }
             ]
+        },
+        {
+            "id": "code-callout",
+            "type": "cta",
+            "visible": true,
+            "background": "white",
+            "padding": "compact",
+            "align": "left",
+            "inMenu": "no",
+            "layout": "boxed",
+            "title": "Already know your product codes?",
+            "subtitle": "Send your M, D, C or L list for contract pricing across 5 L, 20 L and 25 L sizes.",
+            "buttonLabel": "Send code list",
+            "buttonLink": "#enquiry"
         },
         {
             "id": "range",
@@ -995,6 +1026,25 @@
                 {
                     "title": "Reseller terms",
                     "text": "Separate pricing for distributors and retailers."
+                }
+            ]
+        },
+        {
+            "id": "trial-kit",
+            "type": "banners",
+            "visible": true,
+            "background": "white",
+            "padding": "compact",
+            "align": "left",
+            "inMenu": "no",
+            "layout": "split",
+            "items": [
+                {
+                    "title": "Testing Cleany Genie on site?",
+                    "subtitle": "Request 5 L trial packs for your housekeeping, kitchen or laundry team before ordering 25 L jerry cans.",
+                    "buttonLabel": "Request trial packs",
+                    "buttonLink": "#enquiry",
+                    "image": "/brands/cleany-genie/product-banners/detergent-banner.webp"
                 }
             ]
         },
