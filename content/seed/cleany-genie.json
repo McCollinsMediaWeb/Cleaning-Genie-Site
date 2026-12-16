@@ -54,8 +54,8 @@
             "primaryLabel": "Get trade pricing",
             "secondaryLabel": "Shop on Amazon",
             "secondaryLink": "https://www.amazon.ae/stores/page/BFB00D2F-CEBA-4C14-8187-E7AD0C8BA951",
-            "bannerDesktop": "/brands/cleany-genie/hero_desktop.webp",
-            "bannerMobile": "/brands/cleany-genie/hero_mobile.webp",
+            "bannerDesktop": "/brands/cleany-genie/hero-banner-desktop.webp",
+            "bannerMobile": "/brands/cleany-genie/hero-banner-mobile.webp",
             "imageHeight": 560,
             "images": [
                 {
@@ -464,9 +464,9 @@
             "layout": "dark",
             "items": [
                 {
-                    "title": "Order 25 L drums for hotels, laundries and facilities",
+                    "title": "Order 25 L jerry cans for hotels, laundries and facilities",
                     "subtitle": "The same formulas as the 5 L packs in 25 L drums, with contract pricing against your monthly use.",
-                    "buttonLabel": "Get drum pricing",
+                    "buttonLabel": "Get jerry can pricing",
                     "buttonLink": "",
                     "image": "/brands/cleany-genie/jerrycans-banner.webp"
                 }
