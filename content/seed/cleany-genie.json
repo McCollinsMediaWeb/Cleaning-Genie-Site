@@ -54,12 +54,12 @@
             "primaryLabel": "Get trade pricing",
             "secondaryLabel": "Shop on Amazon",
             "secondaryLink": "https://www.amazon.ae/stores/page/BFB00D2F-CEBA-4C14-8187-E7AD0C8BA951",
-            "bannerDesktop": "/brands/cleany-genie-new/main-banner-desktop.webp",
-            "bannerMobile": "/brands/cleany-genie-new/main-banner-mobile.jpg",
+            "bannerDesktop": "/brands/cleany-genie/hero_desktop.webp",
+            "bannerMobile": "/brands/cleany-genie/hero_mobile.webp",
             "imageHeight": 560,
             "images": [
                 {
-                    "src": "/brands/cleany-genie-new/main-banner-desktop.webp",
+                    "src": "/brands/cleany-genie/hero_desktop.webp",
                     "height": 100
                 }
             ]
@@ -89,6 +89,46 @@
                 {
                     "value": "7",
                     "label": "Emirates supplied"
+                }
+            ]
+        },
+        {
+            "id": "banners",
+            "type": "banners",
+            "visible": true,
+            "background": "white",
+            "padding": "normal",
+            "align": "left",
+            "inMenu": "no",
+            "layout": "split",
+            "items": [
+                {
+                    "title": "Keep your abaya deep black, wash after wash",
+                    "subtitle": "Abaya shampoo in 5 L packs and 25 L jerry cans.",
+                    "buttonLabel": "Get pricing",
+                    "buttonLink": "",
+                    "image": "/brands/cleany-genie/product-banners/abaya-banner.webp"
+                },
+                {
+                    "title": "Bring back bright whites in every wash",
+                    "subtitle": "Power gel laundry detergent in 5 L packs and 25 L jerry cans.",
+                    "buttonLabel": "Get pricing",
+                    "buttonLink": "",
+                    "image": "/brands/cleany-genie/product-banners/detergent-banner.webp"
+                },
+                {
+                    "title": "Make every towel softer and fresher for days",
+                    "subtitle": "Fabric softener in Pink paradise and French lavender, 5 L and 25 L.",
+                    "buttonLabel": "Get pricing",
+                    "buttonLink": "",
+                    "image": "/brands/cleany-genie/product-banners/softener-banner.webp"
+                },
+                {
+                    "title": "Cut through grease with less scrubbing",
+                    "subtitle": "Lemon dishwash liquid in 5 L packs and 25 L jerry cans.",
+                    "buttonLabel": "Get pricing",
+                    "buttonLink": "",
+                    "image": "/brands/cleany-genie/product-banners/dish-banner.webp"
                 }
             ]
         },
@@ -438,6 +478,27 @@
                     "text": "Cleaning Superstore, Musaffah, Abu Dhabi. Refill Cleany Genie or pick up packs and cartons in store.",
                     "buttonLabel": "Get directions",
                     "buttonLink": "https://maps.app.goo.gl/QFyrGZiJfJJcmKf39"
+                }
+            ]
+        },
+        {
+            "id": "drums",
+            "type": "banners",
+            "visible": true,
+            "background": "white",
+            "padding": "normal",
+            "align": "left",
+            "inMenu": "yes",
+            "anchor": "drums",
+            "menuLabel": "25 L drums",
+            "layout": "dark",
+            "items": [
+                {
+                    "title": "Order 25 L drums for hotels, laundries and facilities",
+                    "subtitle": "The same formulas as the 5 L packs in 25 L drums, with contract pricing against your monthly use.",
+                    "buttonLabel": "Get drum pricing",
+                    "buttonLink": "",
+                    "image": "/brands/cleany-genie/jerrycans-banner.webp"
                 }
             ]
         },

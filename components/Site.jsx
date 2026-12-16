@@ -1,3 +1,4 @@
+import BannerSlider from './BannerSlider';
 import EnquiryForm from './EnquiryForm';
 import Parallax from './Parallax';
 
@@ -260,7 +261,15 @@ function Refill({ s }) {
   );
 }
 
-const RENDER = { hero: Hero, facts: Facts, categories: Categories, products: Products, lists: Lists, text: Text, table: Table, cta: Cta, enquiry: Enquiry, refill: Refill };
+function Banners({ s, enquiryId }) {
+  return (
+    <div className="wrap">
+      <BannerSlider slides={s.items} enquiryId={enquiryId} layout={s.layout} />
+    </div>
+  );
+}
+
+const RENDER = { hero: Hero, facts: Facts, banners: Banners, categories: Categories, products: Products, lists: Lists, text: Text, table: Table, cta: Cta, enquiry: Enquiry, refill: Refill };
 
 export default function Site({ site, preview = false }) {
   const t = site.theme || {};
