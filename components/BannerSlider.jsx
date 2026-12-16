@@ -32,18 +32,20 @@ export default function BannerSlider({ slides = [], enquiryId = 'enquiry', layou
       }}
     >
       <div className="sp-copy">
-        {cur.title ? <h2>{cur.title}</h2> : null}
-        {cur.subtitle ? <p>{cur.subtitle}</p> : null}
-        {cur.buttonLabel ? (
-          <a
-            className="btn btn-a"
-            href={href}
-            target={external ? '_blank' : undefined}
-            rel={external ? 'noopener' : undefined}
-          >
-            {cur.buttonLabel}
-          </a>
-        ) : null}
+        <div className="sp-text" key={`text-${idx}`}>
+          {cur.title ? <h2>{cur.title}</h2> : null}
+          {cur.subtitle ? <p>{cur.subtitle}</p> : null}
+          {cur.buttonLabel ? (
+            <a
+              className="btn btn-a"
+              href={href}
+              target={external ? '_blank' : undefined}
+              rel={external ? 'noopener' : undefined}
+            >
+              {cur.buttonLabel}
+            </a>
+          ) : null}
+        </div>
         {list.length > 1 ? (
           <div className="sp-dots" role="tablist" aria-label="Product spotlights">
             {list.map((s, i) => (
@@ -61,7 +63,17 @@ export default function BannerSlider({ slides = [], enquiryId = 'enquiry', layou
         ) : null}
       </div>
       <div className="sp-media">
-        {cur.image ? <img src={cur.image} alt={cur.title || ''} /> : null}
+        {cur.image ? (
+          <img
+            key={`img-${idx}`}
+            src={cur.image}
+            alt={cur.title || ''}
+            width="1179"
+            height="880"
+            loading="lazy"
+            decoding="async"
+          />
+        ) : null}
         {list.length > 1 ? (
           <div className="sp-arrows">
             <button type="button" aria-label="Previous slide" onClick={() => go(-1)}>
