@@ -84,7 +84,7 @@
                 },
                 {
                     "value": "25 L",
-                    "label": "Largest drum size"
+                    "label": "Largest jerry can size"
                 },
                 {
                     "value": "7",
@@ -391,7 +391,7 @@
             "menuLabel": "About",
             "layout": "with-side",
             "title": "Built for how buildings are actually cleaned here",
-            "body": "Cleany Genie makes cleaning chemicals for the people who clean professionally: housekeeping teams, laundry operators, facilities contractors and the staff who look after labour accommodation.\n\nEverything is sold in working sizes. The smallest format is a 500 ml hand wash; the largest is a 25 litre drum. The concentrates dilute down, so the cost per use stays low on a site that gets through chemical daily.\n\nTwo products in the laundry range exist because of this market specifically. Kandoora and abaya are washed more often than anything else in a UAE household, and a general detergent greys one and dulls the other. L12 and M27 are made for those two garments and nothing else.",
+            "body": "Cleany Genie makes cleaning chemicals for the people who clean professionally: housekeeping teams, laundry operators, facilities contractors and the staff who look after labour accommodation.\n\nEverything is sold in working sizes. The smallest format is a 500 ml hand wash; the largest is a 25 litre jerry can. The concentrates dilute down, so the cost per use stays low on a site that gets through chemical daily.\n\nTwo products in the laundry range exist because of this market specifically. Kandoora and abaya are washed more often than anything else in a UAE household, and a general detergent greys one and dulls the other. L12 and M27 are made for those two garments and nothing else.",
             "side": [
                 {
                     "label": "Range",
@@ -439,33 +439,33 @@
                 },
                 {
                     "value": "5 L",
-                    "label": "Jerrycan"
+                    "label": "Jerry can"
                 },
                 {
                     "value": "20 L",
-                    "label": "Drum"
+                    "label": "Jerry can"
                 },
                 {
                     "value": "25 L",
-                    "label": "Drum"
+                    "label": "Jerry can"
                 }
             ]
         },
         {
-            "id": "drums",
+            "id": "jerry-cans",
             "type": "banners",
             "visible": true,
             "background": "white",
             "padding": "normal",
             "align": "left",
             "inMenu": "yes",
-            "anchor": "drums",
-            "menuLabel": "25 L drums",
+            "anchor": "jerry-cans",
+            "menuLabel": "25 L jerry cans",
             "layout": "dark",
             "items": [
                 {
                     "title": "Order 25 L jerry cans for hotels, laundries and facilities",
-                    "subtitle": "The same formulas as the 5 L packs in 25 L drums, with contract pricing against your monthly use.",
+                    "subtitle": "The same formulas as the 5 L packs in 25 L jerry cans, with contract pricing against your monthly use.",
                     "buttonLabel": "Get jerry can pricing",
                     "buttonLink": "",
                     "image": "/brands/cleany-genie/jerrycans-banner.webp"
@@ -492,7 +492,7 @@
                     "text": "Priced against your monthly consumption, not list price."
                 },
                 {
-                    "title": "Drum sizes",
+                    "title": "Jerry can sizes",
                     "text": "20 L and 25 L on the lines you use most."
                 },
                 {
@@ -523,7 +523,7 @@
             "anchor": "enquiry",
             "layout": "split",
             "title": "Ask for a quote",
-            "subtitle": "Send the products and monthly quantities you need. We price the drum sizes against them and come back with terms.",
+            "subtitle": "Send the products and monthly quantities you need. We price the jerry can sizes against them and come back with terms.",
             "businessTypes": [
                 "Hotel or apartments",
                 "Laundry",
@@ -542,7 +542,7 @@
                 "Washroom care",
                 "Garbage bags"
             ],
-            "volumeUnit": "drums",
+            "volumeUnit": "jerry cans",
             "buttonLabel": "Send on WhatsApp",
             "successText": "Thank you. WhatsApp opens in a new tab with your enquiry filled in."
         },
