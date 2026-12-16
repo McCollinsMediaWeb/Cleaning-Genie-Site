@@ -1,6 +1,7 @@
 import BannerSlider from './BannerSlider';
 import EnquiryForm from './EnquiryForm';
 import Parallax from './Parallax';
+import ProductFilterGrid from './ProductFilterGrid';
 
 const yes = (v, d = true) => (v === undefined || v === '' ? d : v === 'yes' || v === true);
 
@@ -126,17 +127,12 @@ function Products({ s }) {
   return (
     <div className="wrap">
       <Head s={s} />
-      <div className={`rg card-${s.cardStyle || 'plain'}`} style={{ '--cols': s.layout || '4' }}>
-        {(s.items || []).map((p, i) => (
-          <a className="card" key={i} href={p.link || '#'} target={p.link ? '_blank' : undefined} rel="noopener">
-            <div className="shot">{p.image ? <img src={p.image} alt={p.name} loading="lazy" /> : null}<i /></div>
-            {p.code ? <small className="code">{p.code}</small> : null}
-            <b>{p.name}</b>
-            {p.size ? <span>{p.size}</span> : null}
-            {p.link && s.linkLabel ? <em>{s.linkLabel}</em> : null}
-          </a>
-        ))}
-      </div>
+      <ProductFilterGrid
+        items={s.items || []}
+        layout={s.layout || '4'}
+        cardStyle={s.cardStyle || 'plain'}
+        linkLabel={s.linkLabel || ''}
+      />
       {s.note ? <p className="note">{s.note}</p> : null}
     </div>
   );
