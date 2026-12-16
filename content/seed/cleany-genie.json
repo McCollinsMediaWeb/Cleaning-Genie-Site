@@ -452,36 +452,6 @@
             ]
         },
         {
-            "id": "refill",
-            "type": "refill",
-            "visible": true,
-            "background": "white",
-            "padding": "normal",
-            "align": "left",
-            "inMenu": "yes",
-            "anchor": "refill",
-            "menuLabel": "Refill stations",
-            "layout": "two-column",
-            "title": "Refill Cleany Genie at Cleaning Superstore in Ajman and Abu Dhabi",
-            "subtitle": "",
-            "bannerDesktop": "/brands/cleany-genie-new/refill-banner-desktop.jpg",
-            "bannerMobile": "/brands/cleany-genie-new/refill-banner-mobile.webp",
-            "items": [
-                {
-                    "title": "Ajman",
-                    "text": "Cleaning Superstore, Ajman. Refill Cleany Genie or pick up packs and cartons in store.",
-                    "buttonLabel": "Get directions",
-                    "buttonLink": "https://maps.app.goo.gl/89bVNz4TtBfCmZKS8"
-                },
-                {
-                    "title": "Abu Dhabi",
-                    "text": "Cleaning Superstore, Musaffah, Abu Dhabi. Refill Cleany Genie or pick up packs and cartons in store.",
-                    "buttonLabel": "Get directions",
-                    "buttonLink": "https://maps.app.goo.gl/QFyrGZiJfJJcmKf39"
-                }
-            ]
-        },
-        {
             "id": "drums",
             "type": "banners",
             "visible": true,
