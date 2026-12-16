@@ -79,7 +79,6 @@
             "align": "left",
             "inMenu": "no",
             "layout": "row",
-            "proofNote": "English & Arabic labels · GMP manufactured in UAE · Direct from factory",
             "items": [
                 {
                     "value": "111",
@@ -353,20 +352,6 @@
                     "size": "25 L / 5 L"
                 }
             ]
-        },
-        {
-            "id": "code-callout",
-            "type": "cta",
-            "visible": true,
-            "background": "white",
-            "padding": "compact",
-            "align": "left",
-            "inMenu": "no",
-            "layout": "boxed",
-            "title": "Already know your product codes?",
-            "subtitle": "Send your M, D, C or L list for contract pricing across 5 L, 20 L and 25 L sizes.",
-            "buttonLabel": "Send code list",
-            "buttonLink": "#enquiry"
         },
         {
             "id": "range",
