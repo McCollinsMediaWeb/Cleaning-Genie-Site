@@ -1,13 +1,11 @@
 'use client';
 import { useState } from 'react';
 
-const EMIRATES = ['Dubai', 'Abu Dhabi', 'Sharjah', 'Ajman', 'Ras Al Khaimah', 'Fujairah', 'Umm Al Quwain'];
-
 export default function EnquiryForm({ brand, brandName, whatsapp, section }) {
   const unit = section.volumeUnit || 'cartons';
   const types = section.businessTypes?.length ? section.businessTypes : ['Retailer', 'Distributor', 'Other'];
   const volumes = [`Under 10 ${unit}`, `10 to 50 ${unit}`, `50 to 200 ${unit}`, `More than 200 ${unit}`, 'Not sure yet'];
-  const empty = { name: '', company: '', phone: '', businessType: types[0], emirate: EMIRATES[0], products: [], volume: volumes[0], notes: '', website: '' };
+  const empty = { name: '', company: '', phone: '', businessType: types[0], products: [], volume: volumes[0], notes: '', website: '' };
   const [f, setF] = useState(empty);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState({ text: '', err: false });
@@ -17,7 +15,7 @@ export default function EnquiryForm({ brand, brandName, whatsapp, section }) {
   const text = () =>
     `Hi, I would like trade pricing on ${brandName}.\n\nName: ${f.name}\nCompany: ${f.company}` +
     (f.phone ? `\nPhone: ${f.phone}` : '') +
-    `\nBusiness type: ${f.businessType}\nEmirate: ${f.emirate}\nProducts: ${f.products.join(', ') || 'Not specified'}\nMonthly volume: ${f.volume}` +
+    `\nBusiness type: ${f.businessType}\nProducts: ${f.products.join(', ') || 'Not specified'}\nMonthly volume: ${f.volume}` +
     (f.notes ? `\nNotes: ${f.notes}` : '');
 
   const valid = () => {
@@ -103,8 +101,7 @@ export default function EnquiryForm({ brand, brandName, whatsapp, section }) {
         <label>Phone (optional)<input value={f.phone} onChange={set('phone')} autoComplete="tel" inputMode="tel" /></label>
         <label>Business type<select value={f.businessType} onChange={set('businessType')}>{types.map((t) => <option key={t}>{t}</option>)}</select></label>
       </div>
-      <div className="row2">
-        <label>Emirate<select value={f.emirate} onChange={set('emirate')}>{EMIRATES.map((t) => <option key={t}>{t}</option>)}</select></label>
+      <div className="row1">
         <label>Estimated monthly volume<select value={f.volume} onChange={set('volume')}>{volumes.map((t) => <option key={t}>{t}</option>)}</select></label>
       </div>
       {section.productOptions?.length ? (
