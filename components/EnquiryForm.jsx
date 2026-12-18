@@ -120,9 +120,9 @@ export default function EnquiryForm({ brand, brandName, whatsapp, section }) {
           </div>
         </fieldset>
       ) : null}
-      <label>Anything else<textarea value={f.notes} onChange={set('notes')} placeholder="Products, sizes, delivery frequency" /></label>
+      <label>Message (optional)<textarea value={f.notes} onChange={set('notes')} placeholder="Products, sizes and how often you order" /></label>
       <div className="fa">
-        <button className="btn btn-a" type="submit" disabled={busy}>{busy ? 'Sending...' : (section.buttonLabel || 'Send enquiry')}</button>
+        <button className="btn btn-a" type="submit" disabled={busy}>{busy ? 'Sending...' : (section.buttonLabel || 'Send inquiry')}</button>
         <button className="btn btn-o" type="button" onClick={copy}>Copy enquiry</button>
         <span className={`msg ${msg.err ? 'err' : ''}`} aria-live="polite">{msg.text}</span>
       </div>

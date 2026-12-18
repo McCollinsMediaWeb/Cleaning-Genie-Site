@@ -18,9 +18,9 @@
     },
     "contact": {
         "whatsapp": "971589661171",
-        "whatsappDisplay": "+971 58 966 1171",
+        "whatsappDisplay": "",
         "email": "",
-        "deliveryNote": "All seven emirates"
+        "deliveryNote": ""
     },
     "nav": {
         "show": "yes",
@@ -1048,7 +1048,7 @@
                 "Garbage bags"
             ],
             "volumeUnit": "jerry cans",
-            "buttonLabel": "Send on WhatsApp",
+            "buttonLabel": "Send inquiry",
             "successText": "Thank you. WhatsApp opens in a new tab with your enquiry filled in."
         },
         {

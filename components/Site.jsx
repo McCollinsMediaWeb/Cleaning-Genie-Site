@@ -251,11 +251,13 @@ function Enquiry({ s, site }) {
       <div data-reveal="">
         <h2>{s.title}</h2>
         {s.subtitle ? <p className="sub">{s.subtitle}</p> : null}
-        <div className="contact">
-          {site.contact?.whatsappDisplay ? <div><b>WhatsApp</b><span>{site.contact.whatsappDisplay}</span></div> : null}
-          {site.contact?.email ? <div><b>Email</b><span>{site.contact.email}</span></div> : null}
-          {site.contact?.deliveryNote ? <div><b>Delivery</b><span>{site.contact.deliveryNote}</span></div> : null}
-        </div>
+        {site.contact?.whatsappDisplay || site.contact?.email || site.contact?.deliveryNote ? (
+          <div className="contact">
+            {site.contact?.whatsappDisplay ? <div><b>WhatsApp</b><span>{site.contact.whatsappDisplay}</span></div> : null}
+            {site.contact?.email ? <div><b>Email</b><span>{site.contact.email}</span></div> : null}
+            {site.contact?.deliveryNote ? <div><b>Delivery</b><span>{site.contact.deliveryNote}</span></div> : null}
+          </div>
+        ) : null}
       </div>
       <div data-reveal="" style={{ '--rd': '80ms' }}>
         <EnquiryForm brand={site.brand} brandName={site.name} whatsapp={site.contact?.whatsapp} section={s} />
