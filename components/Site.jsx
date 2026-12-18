@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import BannerSlider from './BannerSlider';
 import CategoryLink from './CategoryLink';
 import EnquiryForm from './EnquiryForm';
@@ -6,11 +7,6 @@ import Parallax from './Parallax';
 import ProductFilterGrid from './ProductFilterGrid';
 
 const yes = (v, d = true) => (v === undefined || v === '' ? d : v === 'yes' || v === true);
-
-function fontHref(font) {
-  const f = encodeURIComponent(font || 'Inter').replace(/%20/g, '+');
-  return `https://fonts.googleapis.com/css2?family=${f}:wght@400;500;600;700&family=Tajawal:wght@500;700&display=swap`;
-}
 
 function Head({ s }) {
   if (!s.title && !s.subtitle) return null;
@@ -51,7 +47,7 @@ function Hero({ s, site, enquiryId }) {
         <div className="wrap hero-full-wrap">{textBlock}</div>
         <div className="hero-full-media">
           <picture>
-            {desktopBanner ? <source media="(min-width: 1024px)" srcSet={desktopBanner} width="1920" height="650" /> : null}
+            {desktopBanner ? <source media="(min-width: 1100px)" srcSet={desktopBanner} width="1920" height="650" /> : null}
             <img
               src={mobileBanner}
               alt={s.title || site.name || ''}
@@ -126,7 +122,7 @@ function Categories({ s, rangeId }) {
               {s.layout !== 'text' ? (
                 c.image ? (
                   <div className="cat-img">
-                    <img src={c.image} alt={c.name || ''} width="800" height="600" loading="lazy" decoding="async" />
+                    <Image src={c.image} alt={c.name || ''} width={800} height={600} unoptimized />
                   </div>
                 ) : (
                   <span className="ph" aria-hidden="true">{(c.name || '').slice(0, 1)}</span>
@@ -316,7 +312,7 @@ export default function Site({ site, preview = false }) {
   const t = site.theme || {};
   const style = {
     '--a': t.accent, '--a2': t.accentDark, '--tint': t.tint, '--ink': t.ink, '--body': t.body,
-    '--f': `'${t.font || 'Inter'}', system-ui, sans-serif`, '--hw': t.headingWeight || 700,
+    '--f': t.font === 'Archivo' || !t.font ? "var(--font-archivo), 'Archivo', system-ui, sans-serif" : `'${t.font}', system-ui, sans-serif`, '--hw': t.headingWeight || 700,
     '--r': `${Number(t.radius ?? 18)}px`,
     '--btnr': t.buttonShape === 'square' ? '3px' : t.buttonShape === 'rounded' ? '10px' : '999px',
     '--max': `${Number(t.maxWidth) || 1200}px`,
@@ -331,7 +327,6 @@ export default function Site({ site, preview = false }) {
   const bar = site.announcement;
   return (
     <div className="site" style={style}>
-      <link rel="stylesheet" href={fontHref(t.font)} />
       {bar && yes(bar.enabled, false) && bar.text ? (
         <div className="promo-bar">
           <div className="wrap promo-in">
@@ -348,7 +343,7 @@ export default function Site({ site, preview = false }) {
         <nav className={`nav ${yes(nav.sticky) ? 'sticky' : ''}`}>
           <div className="wrap nv">
             <a href="#top" aria-label={site.name}>
-              {site.logo ? <img src={site.logo} alt={site.name} width="400" height="66" style={{ height: `${site.logoHeight || 36}px` }} /> : <b className="wordmark">{site.name}</b>}
+              {site.logo ? <Image src={site.logo} alt={site.name} width={400} height={66} unoptimized style={{ height: `${site.logoHeight || 36}px`, width: 'auto' }} /> : <b className="wordmark">{site.name}</b>}
             </a>
             <div className="nl">
               {menu.map((m) => (<a key={m.id} href={`#${m.anchor}`}>{m.menuLabel || m.title || m.anchor}</a>))}
@@ -382,7 +377,7 @@ export default function Site({ site, preview = false }) {
       </main>
       <footer className="foot">
         <div className="wrap ft">
-          {site.logo ? <img src={site.logo} alt={site.name} style={{ height: `${Math.max(20, (site.logoHeight || 36) - 6)}px` }} /> : <b>{site.name}</b>}
+          {site.logo ? <Image src={site.logo} alt={site.name} width={400} height={66} unoptimized style={{ height: `${Math.max(20, (site.logoHeight || 36) - 6)}px`, width: 'auto' }} /> : <b>{site.name}</b>}
           {site.footer?.text ? <span>{site.footer.text}</span> : null}
           {yes(site.footer?.showAmazon) && site.amazonStore ? <a href={site.amazonStore} target="_blank" rel="noopener">Amazon.ae store</a> : null}
           {site.contact?.whatsappDisplay ? <span>WhatsApp {site.contact.whatsappDisplay}</span> : null}

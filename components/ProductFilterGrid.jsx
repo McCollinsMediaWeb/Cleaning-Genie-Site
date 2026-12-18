@@ -1,4 +1,5 @@
 'use client';
+import Image from 'next/image';
 import { useEffect, useMemo, useState } from 'react';
 
 const DEFAULT_SIZES = [
@@ -16,6 +17,7 @@ export default function ProductFilterGrid({
 }) {
   const [size, setSize] = useState('all');
   const [category, setCategory] = useState('all');
+  const [expanded, setExpanded] = useState(false);
 
   const hasFilters = useMemo(
     () => items.some((p) => p?.category || p?.sizeGroup),
@@ -41,6 +43,7 @@ export default function ProductFilterGrid({
       if (e.detail?.category) {
         setSize('all');
         setCategory(e.detail.category);
+        setExpanded(true);
       }
     };
     window.addEventListener('cleany:filter-category', onJump);
@@ -58,6 +61,7 @@ export default function ProductFilterGrid({
 
   const selectCategory = (cat) => {
     setCategory(cat);
+    setExpanded(true);
     if (typeof window !== 'undefined') {
       const hash = window.location.hash || '';
       const next = cat === 'all' ? `${window.location.pathname}${hash}` : `?cat=${encodeURIComponent(cat)}${hash}`;
@@ -70,24 +74,29 @@ export default function ProductFilterGrid({
     selectCategory('all');
   };
 
+  const isShort = !expanded && size === 'all' && category === 'all' && filtered.length > 12;
+
   return (
     <>
       {hasFilters ? (
         <>
-          <div className="fl fl-sz" role="group" aria-label="Filter by size">
+          <div id="rsz" className="fl fl-sz" role="group" aria-label="Filter by size">
             {DEFAULT_SIZES.map((opt) => (
               <button
                 key={opt.value}
                 type="button"
                 aria-pressed={size === opt.value}
-                onClick={() => setSize(opt.value)}
+                onClick={() => {
+                  setSize(opt.value);
+                  setExpanded(true);
+                }}
               >
                 {opt.label}
               </button>
             ))}
           </div>
           {categories.length > 1 ? (
-            <div className="fl" role="group" aria-label="Filter by category">
+            <div id="rct" className="fl" role="group" aria-label="Filter by category">
               {categories.map((cat) => (
                 <button
                   key={cat}
@@ -108,39 +117,48 @@ export default function ProductFilterGrid({
       ) : null}
 
       {filtered.length > 0 ? (
-        <div className={`rg card-${cardStyle || 'plain'}`} style={{ '--cols': layout || '4' }}>
-          {filtered.map((p, i) => {
-            const cta = p.linkLabel || linkLabel;
-            return (
-              <a
-                className="card card-anim"
-                key={`${p.code || ''}-${p.name}-${p.size || ''}-${i}`}
-                href={p.link || '#'}
-                target={p.link ? '_blank' : undefined}
-                rel={p.link ? 'noopener' : undefined}
-                style={{ '--rd': `${Math.min(i, 11) * 30}ms` }}
-              >
-                <div className="shot">
-                  {p.image ? (
-                    <img
-                      src={p.image}
-                      alt={`${p.name}${p.size ? ` ${p.size}` : ''}`}
-                      width="240"
-                      height="240"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                  ) : null}
-                  <i />
-                </div>
-                {p.code ? <small className="code">{p.code}</small> : null}
-                <b>{p.name}</b>
-                {p.size ? <span>{p.size}</span> : null}
-                {p.link && cta ? <em>{cta}</em> : null}
-              </a>
-            );
-          })}
-        </div>
+        <>
+          <div id="rgrid" className={`rg card-${cardStyle || 'plain'}${isShort ? ' short' : ''}`} style={{ '--cols': layout || '4' }}>
+            {filtered.map((p, i) => {
+              const cta = p.linkLabel || linkLabel;
+              const external = Boolean(p.link && p.link.startsWith('http'));
+              return (
+                <a
+                  className="card card-anim"
+                  key={`${p.code || ''}-${p.name}-${p.size || ''}-${i}`}
+                  href={p.link || '#'}
+                  target={external ? '_blank' : undefined}
+                  rel={external ? 'noopener' : undefined}
+                  style={{ '--rd': `${Math.min(i, 11) * 30}ms` }}
+                >
+                  <div className="shot">
+                    {p.image ? (
+                      <Image
+                        src={p.image}
+                        alt={`${p.name}${p.size ? ` ${p.size}` : ''}`}
+                        width={240}
+                        height={240}
+                        unoptimized
+                      />
+                    ) : null}
+                    <i />
+                  </div>
+                  {p.code ? <small className="code">{p.code}</small> : null}
+                  <b>{p.name}</b>
+                  {p.size ? <span>{p.size}</span> : null}
+                  {p.link && cta ? <em>{cta}</em> : null}
+                </a>
+              );
+            })}
+          </div>
+          {isShort ? (
+            <div id="rmore">
+              <button type="button" className="btn btn-o" onClick={() => setExpanded(true)}>
+                Show all products
+              </button>
+            </div>
+          ) : null}
+        </>
       ) : (
         <div className="rg-empty">
           <p>

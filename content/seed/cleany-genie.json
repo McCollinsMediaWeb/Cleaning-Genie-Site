@@ -29,19 +29,19 @@
         "amazonLabel": "Amazon store"
     },
     "announcement": {
-        "enabled": true,
+        "enabled": false,
         "text": "Supplying all 7 emirates · 5 L, 20 L & 25 L sizes · Order by code on WhatsApp",
         "linkLabel": "Get pricing",
         "link": "#enquiry"
     },
     "footer": {
-        "text": "Cleany Genie. Professional cleaning chemicals, UAE.",
+        "text": "Cleany Genie. Professional cleaning chemicals.",
         "showAmazon": "yes"
     },
     "seo": {
         "title": "Cleany Genie | Professional cleaning chemicals, UAE",
         "description": "Concentrates, disinfectants and laundry chemicals in 5, 20 and 25 litre sizes for hotels, laundries, facilities companies and site accommodation.",
-        "shareImage": "/brands/cleany-genie/hero-banner-desktop.webp"
+        "shareImage": "/brands/cleany-genie/hero-design-desktop.webp"
     },
     "sections": [
         {
@@ -53,15 +53,15 @@
             "align": "left",
             "inMenu": "no",
             "layout": "full-banner",
-            "tagline": "Professional cleaning chemicals",
-            "title": "Professional cleaning chemicals, made for the UAE",
+            "tagline": "Clean, like magic",
+            "title": "Professional cleaning chemicals for every job",
             "arabic": "",
             "lede": "Concentrates, disinfectants and laundry chemicals supplied in 5, 20 and 25 litre sizes to hotels, laundries, facilities companies and site accommodation.",
             "primaryLabel": "Get trade pricing",
             "secondaryLabel": "Shop on Amazon",
             "secondaryLink": "https://www.amazon.ae/stores/page/BFB00D2F-CEBA-4C14-8187-E7AD0C8BA951",
-            "bannerDesktop": "/brands/cleany-genie/hero-banner-desktop.webp",
-            "bannerMobile": "/brands/cleany-genie/hero-banner-mobile.webp",
+            "bannerDesktop": "/brands/cleany-genie/hero-design-desktop.webp",
+            "bannerMobile": "/brands/cleany-genie/hero-design-mobile.webp",
             "imageHeight": 560,
             "images": [
                 {
@@ -81,10 +81,6 @@
             "layout": "row",
             "items": [
                 {
-                    "value": "111",
-                    "label": "Products in the range"
-                },
-                {
                     "value": "10",
                     "label": "Product categories"
                 },
@@ -99,7 +95,7 @@
             ]
         },
         {
-            "id": "banners",
+            "id": "featured",
             "type": "banners",
             "visible": true,
             "background": "white",
@@ -112,31 +108,36 @@
                     "title": "Keep your abaya deep black, wash after wash",
                     "subtitle": "Abaya shampoo in 5 L packs and 25 L jerry cans.",
                     "buttonLabel": "Get pricing",
-                    "buttonLink": "",
-                    "image": "/brands/cleany-genie/product-banners/abaya-banner.webp"
+                    "buttonLink": "#enquiry",
+                    "image": "/brands/cleany-genie/featured-abaya-desktop.webp",
+                    "mobileImage": "/brands/cleany-genie/featured-abaya-mobile.webp"
                 },
                 {
-                    "title": "Bring back bright whites in every wash",
-                    "subtitle": "Power gel laundry detergent in 5 L packs and 25 L jerry cans.",
+                    "title": "Make every towel softer and fresher",
+                    "subtitle": "French lavender fabric softener in 5 L and 25 L sizes.",
                     "buttonLabel": "Get pricing",
-                    "buttonLink": "",
-                    "image": "/brands/cleany-genie/product-banners/detergent-banner.webp"
+                    "buttonLink": "#enquiry",
+                    "image": "/brands/cleany-genie/featured-softener-desktop.webp",
+                    "mobileImage": "/brands/cleany-genie/featured-softener-mobile.webp"
                 },
                 {
-                    "title": "Make every towel softer and fresher for days",
-                    "subtitle": "Fabric softener in Pink paradise and French lavender, 5 L and 25 L.",
+                    "title": "Bring back bright whites in every load",
+                    "subtitle": "Power gel laundry detergent in 5 L and 25 L sizes.",
                     "buttonLabel": "Get pricing",
-                    "buttonLink": "",
-                    "image": "/brands/cleany-genie/product-banners/softener-banner.webp"
+                    "buttonLink": "#enquiry",
+                    "image": "/brands/cleany-genie/featured-detergent-desktop.webp",
+                    "mobileImage": "/brands/cleany-genie/featured-detergent-mobile.webp"
                 },
                 {
                     "title": "Cut through grease with less scrubbing",
                     "subtitle": "Lemon dishwash liquid in 5 L packs and 25 L jerry cans.",
                     "buttonLabel": "Get pricing",
-                    "buttonLink": "",
-                    "image": "/brands/cleany-genie/product-banners/dish-banner.webp"
+                    "buttonLink": "#enquiry",
+                    "image": "/brands/cleany-genie/featured-dishwash-desktop.webp",
+                    "mobileImage": "/brands/cleany-genie/featured-dishwash-mobile.webp"
                 }
-            ]
+            ],
+            "anchor": "featured"
         },
         {
             "id": "categories",
@@ -149,8 +150,8 @@
             "anchor": "categories",
             "menuLabel": "Categories",
             "layout": "cards",
-            "title": "Ten categories, built around the jobs a building actually has",
-            "subtitle": "Laundry is the deepest part of the range. In this market it is the job that runs every day of the year.",
+            "title": "Shop by category",
+            "subtitle": "Laundry, floor, kitchen and washroom care, with disinfectants, hygiene, baby, drain and car care to match.",
             "linkLabel": "View products →",
             "items": [
                 {
@@ -364,519 +365,520 @@
             "anchor": "range",
             "menuLabel": "Range",
             "layout": "4",
-            "title": "A selection from the range",
-            "subtitle": "The same chemical is available across the size ladder, so a single villa and a forty-floor tower buy the identical product at the size that suits them.",
+            "title": "The full Cleany Genie range",
+            "subtitle": "Every Cleany Genie product in every size, from 500 ml bottles to 5, 20 and 25 L jerry cans.",
             "linkLabel": "View on Amazon",
             "cardStyle": "plain",
             "note": "",
             "items": [
                 {
-                    "name": "Laundry detergent concentrate",
-                    "size": "5 L",
-                    "code": "M26",
-                    "image": "/brands/cleany-genie/cg_laundry.webp",
-                    "link": "https://www.amazon.ae/dp/B0B5RQT3NH",
-                    "category": "Laundry",
-                    "sizeGroup": "5"
-                },
-                {
-                    "name": "Power gel laundry liquid, lavender",
-                    "size": "5 L",
-                    "code": "M26",
-                    "image": "/brands/cleany-genie/cg_gel.webp",
-                    "link": "https://www.amazon.ae/dp/B0CQRP4LMB",
-                    "category": "Laundry",
-                    "sizeGroup": "5"
-                },
-                {
-                    "name": "Abaya shampoo",
-                    "size": "5 L",
-                    "code": "M27",
-                    "image": "/brands/cleany-genie/cg_abaya.webp",
-                    "link": "https://www.amazon.ae/dp/B0B5RPD3CK",
-                    "category": "Laundry",
-                    "sizeGroup": "5"
-                },
-                {
-                    "name": "Kandoora shampoo",
-                    "size": "5 L",
-                    "code": "L12",
-                    "image": "/brands/cleany-genie/cg_kandoora.webp",
-                    "link": "https://www.amazon.ae/dp/B09QJTCP4M",
-                    "category": "Laundry",
-                    "sizeGroup": "5"
-                },
-                {
-                    "name": "Antibacterial floor cleaner, citrus pine",
-                    "size": "5 L",
-                    "code": "M5",
-                    "image": "/brands/cleany-genie/cg_floor.webp",
-                    "link": "https://www.amazon.ae/dp/B09SGN5RDH",
-                    "category": "Floors",
-                    "sizeGroup": "5"
-                },
-                {
-                    "name": "Floor cleaner, sunny lemon",
-                    "size": "5 L",
-                    "code": "M4",
-                    "image": "/brands/cleany-genie/cg_lemon.webp",
-                    "link": "https://www.amazon.ae/dp/B08HWXPKKR",
-                    "category": "Floors",
-                    "sizeGroup": "5"
-                },
-                {
-                    "name": "Tile and grout cleaner",
-                    "size": "5 L",
-                    "code": "M21",
-                    "image": "/brands/cleany-genie/cg_grout.webp",
-                    "link": "https://www.amazon.ae/dp/B08HXVXTKV",
-                    "category": "Floors",
-                    "sizeGroup": "5"
-                },
-                {
-                    "name": "Dishwash liquid, lemon",
-                    "size": "5 L",
-                    "code": "M3",
-                    "image": "/brands/cleany-genie/cg_dish.webp",
-                    "link": "https://www.amazon.ae/dp/B0B5RTG5DD",
-                    "category": "Kitchen",
-                    "sizeGroup": "5"
-                },
-                {
-                    "name": "All purpose cleaner, crisp lemon",
-                    "size": "5 L",
-                    "code": "M11",
-                    "image": "/brands/cleany-genie/cg_apc.webp",
-                    "link": "https://www.amazon.ae/dp/B08HXRX1CD",
-                    "category": "Surfaces",
-                    "sizeGroup": "5"
-                },
-                {
-                    "name": "All purpose cleaner, lavender pine",
-                    "size": "5 L",
-                    "code": "M11",
-                    "image": "/brands/cleany-genie/cg_glass.webp",
-                    "link": "https://www.amazon.ae/dp/B0B5RQ1Q2R",
-                    "category": "Surfaces",
-                    "sizeGroup": "5"
-                },
-                {
-                    "name": "Kitchen maxi roll",
-                    "size": "700 g",
-                    "code": "",
-                    "image": "/brands/cleany-genie/cg_roll.webp",
-                    "link": "https://www.amazon.ae/dp/B0C8B5Q5XD",
-                    "category": "Kitchen",
-                    "sizeGroup": "small"
-                },
-                {
-                    "name": "Power gel laundry detergent, green",
-                    "size": "5 L",
-                    "code": "M26",
-                    "category": "Laundry",
-                    "sizeGroup": "5",
-                    "image": "/brands/cleany-genie/cg_power_gel_laundry_detergent_green_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Power%20gel%20laundry%20detergent%2C%20green%20%28M26%29%2C%205%20L",
-                    "linkLabel": "Ask for pricing"
-                },
-                {
                     "name": "Power gel laundry detergent, blue",
-                    "size": "25 L",
                     "code": "M26",
+                    "size": "5 L",
+                    "sizeGroup": "5",
                     "category": "Laundry",
-                    "sizeGroup": "jerrycan",
-                    "image": "/brands/cleany-genie/cg_power_gel_laundry_detergent_blue_25_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Power%20gel%20laundry%20detergent%2C%20blue%20%28M26%29%2C%2025%20L",
+                    "image": "/brands/cleany-genie/cg_power_gel_laundry_detergent_blue_5_l.webp",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Power gel laundry detergent, lavender",
-                    "size": "25 L",
                     "code": "M26",
+                    "size": "5 L",
+                    "sizeGroup": "5",
                     "category": "Laundry",
+                    "image": "/brands/cleany-genie/cg_power_gel_laundry_detergent_lavender_5_l.webp",
+                    "link": "#enquiry",
+                    "linkLabel": "Ask for pricing"
+                },
+                {
+                    "name": "Power gel laundry detergent, green",
+                    "code": "M26",
+                    "size": "5 L",
+                    "sizeGroup": "5",
+                    "category": "Laundry",
+                    "image": "/brands/cleany-genie/cg_power_gel_laundry_detergent_green_5_l.webp",
+                    "link": "#enquiry",
+                    "linkLabel": "Ask for pricing"
+                },
+                {
+                    "name": "Power gel laundry detergent, blue",
+                    "code": "M26",
+                    "size": "25 L",
                     "sizeGroup": "jerrycan",
+                    "category": "Laundry",
+                    "image": "/brands/cleany-genie/cg_power_gel_laundry_detergent_blue_25_l.webp",
+                    "link": "#enquiry",
+                    "linkLabel": "Ask for pricing"
+                },
+                {
+                    "name": "Power gel laundry detergent, lavender",
+                    "code": "M26",
+                    "size": "25 L",
+                    "sizeGroup": "jerrycan",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_power_gel_laundry_detergent_lavender_25_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Power%20gel%20laundry%20detergent%2C%20lavender%20%28M26%29%2C%2025%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Fabric softener, pink paradise",
-                    "size": "5 L",
                     "code": "M24",
-                    "category": "Laundry",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_fabric_softener_pink_paradise_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Fabric%20softener%2C%20pink%20paradise%20%28M24%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Fabric softener, French lavender",
-                    "size": "5 L",
                     "code": "M24",
-                    "category": "Laundry",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_fabric_softener_french_lavender_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Fabric%20softener%2C%20French%20lavender%20%28M24%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Fabric softener, pink paradise",
-                    "size": "25 L",
                     "code": "M24",
-                    "category": "Laundry",
+                    "size": "25 L",
                     "sizeGroup": "jerrycan",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_fabric_softener_pink_paradise_25_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Fabric%20softener%2C%20pink%20paradise%20%28M24%29%2C%2025%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Fabric softener, French lavender",
-                    "size": "25 L",
                     "code": "M24",
-                    "category": "Laundry",
+                    "size": "25 L",
                     "sizeGroup": "jerrycan",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_fabric_softener_french_lavender_25_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Fabric%20softener%2C%20French%20lavender%20%28M24%29%2C%2025%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Abaya shampoo",
-                    "size": "25 L",
                     "code": "M27",
+                    "size": "5 L",
+                    "sizeGroup": "5",
                     "category": "Laundry",
+                    "image": "/brands/cleany-genie/cg_abaya_shampoo_5_l.webp",
+                    "link": "#enquiry",
+                    "linkLabel": "Ask for pricing"
+                },
+                {
+                    "name": "Abaya shampoo",
+                    "code": "M27",
+                    "size": "25 L",
                     "sizeGroup": "jerrycan",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_abaya_shampoo_25_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Abaya%20shampoo%20%28M27%29%2C%2025%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Kandoora shampoo",
-                    "size": "25 L",
                     "code": "L12",
+                    "size": "5 L",
+                    "sizeGroup": "5",
                     "category": "Laundry",
+                    "image": "/brands/cleany-genie/cg_kandoora_shampoo_5_l.webp",
+                    "link": "#enquiry",
+                    "linkLabel": "Ask for pricing"
+                },
+                {
+                    "name": "Kandoora shampoo",
+                    "code": "L12",
+                    "size": "25 L",
                     "sizeGroup": "jerrycan",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_kandoora_shampoo_25_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Kandoora%20shampoo%20%28L12%29%2C%2025%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Baby laundry detergent",
-                    "size": "5 L",
                     "code": "",
-                    "category": "Laundry",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_baby_laundry_detergent_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Baby%20laundry%20detergent%20%28%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Baby fabric softener",
-                    "size": "5 L",
                     "code": "",
-                    "category": "Laundry",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_baby_fabric_softener_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Baby%20fabric%20softener%20%28%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Oxi clean stain remover, colour",
-                    "size": "3 L",
                     "code": "",
-                    "category": "Laundry",
+                    "size": "3 L",
                     "sizeGroup": "small",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_oxi_clean_stain_remover_colour_3_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Oxi%20clean%20stain%20remover%2C%20colour%20%28%29%2C%203%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Oxi clean stain remover, white",
-                    "size": "3 L",
                     "code": "",
-                    "category": "Laundry",
+                    "size": "3 L",
                     "sizeGroup": "small",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_oxi_clean_stain_remover_white_3_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Oxi%20clean%20stain%20remover%2C%20white%20%28%29%2C%203%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Ironing water, velvet rose",
-                    "size": "1 L",
                     "code": "",
-                    "category": "Laundry",
+                    "size": "1 L",
                     "sizeGroup": "small",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_ironing_water_velvet_rose_1_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Ironing%20water%2C%20velvet%20rose%20%28%29%2C%201%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Ironing water, ocean",
+                    "code": "",
                     "size": "1 L",
-                    "code": "",
-                    "category": "Laundry",
                     "sizeGroup": "small",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_ironing_water_ocean_1_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Ironing%20water%2C%20ocean%20%28%29%2C%201%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Distilled water",
+                    "code": "",
                     "size": "2 L",
-                    "code": "",
-                    "category": "Laundry",
                     "sizeGroup": "small",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_distilled_water_2_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Distilled%20water%20%28%29%2C%202%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Distilled water",
-                    "size": "5 L",
                     "code": "",
-                    "category": "Laundry",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Laundry",
                     "image": "/brands/cleany-genie/cg_distilled_water_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Distilled%20water%20%28%29%2C%205%20L",
+                    "link": "#enquiry",
+                    "linkLabel": "Ask for pricing"
+                },
+                {
+                    "name": "Floor cleaner, sunny lemon",
+                    "code": "M4",
+                    "size": "5 L",
+                    "sizeGroup": "5",
+                    "category": "Floors",
+                    "image": "/brands/cleany-genie/cg_floor_cleaner_sunny_lemon_5_l.webp",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Antibacterial floor cleaner, citrus pine",
-                    "size": "25 L",
                     "code": "M5",
+                    "size": "5 L",
+                    "sizeGroup": "5",
                     "category": "Floors",
+                    "image": "/brands/cleany-genie/cg_antibacterial_floor_cleaner_citrus_pine_5_l.webp",
+                    "link": "#enquiry",
+                    "linkLabel": "Ask for pricing"
+                },
+                {
+                    "name": "Antibacterial floor cleaner, citrus pine",
+                    "code": "M5",
+                    "size": "25 L",
                     "sizeGroup": "jerrycan",
+                    "category": "Floors",
                     "image": "/brands/cleany-genie/cg_antibacterial_floor_cleaner_citrus_pine_25_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Antibacterial%20floor%20cleaner%2C%20citrus%20pine%20%28M5%29%2C%2025%20L",
+                    "link": "#enquiry",
+                    "linkLabel": "Ask for pricing"
+                },
+                {
+                    "name": "Acidic tile and grout cleaner",
+                    "code": "M21",
+                    "size": "5 L",
+                    "sizeGroup": "5",
+                    "category": "Floors",
+                    "image": "/brands/cleany-genie/cg_acidic_tile_and_grout_cleaner_5_l.webp",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Carpet shampoo, low foam",
-                    "size": "5 L",
                     "code": "C2",
-                    "category": "Floors",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Floors",
                     "image": "/brands/cleany-genie/cg_carpet_shampoo_low_foam_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Carpet%20shampoo%2C%20low%20foam%20%28C2%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Dishwash liquid, lemon zest",
-                    "size": "25 L",
                     "code": "M3",
+                    "size": "5 L",
+                    "sizeGroup": "5",
                     "category": "Kitchen",
+                    "image": "/brands/cleany-genie/cg_dishwash_liquid_lemon_zest_5_l.webp",
+                    "link": "#enquiry",
+                    "linkLabel": "Ask for pricing"
+                },
+                {
+                    "name": "Dishwash liquid, lemon zest",
+                    "code": "M3",
+                    "size": "25 L",
                     "sizeGroup": "jerrycan",
+                    "category": "Kitchen",
                     "image": "/brands/cleany-genie/cg_dishwash_liquid_lemon_zest_25_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Dishwash%20liquid%2C%20lemon%20zest%20%28M3%29%2C%2025%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Oven cleaner and degreaser",
-                    "size": "5 L",
                     "code": "M16",
-                    "category": "Kitchen",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Kitchen",
                     "image": "/brands/cleany-genie/cg_oven_cleaner_and_degreaser_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Oven%20cleaner%20and%20degreaser%20%28M16%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Stainless steel cleaner",
-                    "size": "5 L",
                     "code": "M10",
-                    "category": "Kitchen",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Kitchen",
                     "image": "/brands/cleany-genie/cg_stainless_steel_cleaner_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Stainless%20steel%20cleaner%20%28M10%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Toilet cleaner, citrus pine",
-                    "size": "5 L",
                     "code": "M20",
-                    "category": "Washroom",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Washroom",
                     "image": "/brands/cleany-genie/cg_toilet_cleaner_citrus_pine_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Toilet%20cleaner%2C%20citrus%20pine%20%28M20%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Sink and drain gel (pack of 3)",
-                    "size": "1 L",
                     "code": "",
-                    "category": "Washroom",
+                    "size": "1 L",
                     "sizeGroup": "small",
+                    "category": "Washroom",
                     "image": "/brands/cleany-genie/cg_sink_and_drain_gel_pack_of_3_1_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Sink%20and%20drain%20gel%20%28pack%20of%203%29%20%28%29%2C%201%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Antibacterial pine disinfectant",
-                    "size": "5 L",
                     "code": "D4",
-                    "category": "Disinfectant",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Disinfectant",
                     "image": "/brands/cleany-genie/cg_antibacterial_pine_disinfectant_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Antibacterial%20pine%20disinfectant%20%28D4%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Antibacterial pine disinfectant",
-                    "size": "25 L",
                     "code": "D4",
-                    "category": "Disinfectant",
+                    "size": "25 L",
                     "sizeGroup": "jerrycan",
+                    "category": "Disinfectant",
                     "image": "/brands/cleany-genie/cg_antibacterial_pine_disinfectant_25_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Antibacterial%20pine%20disinfectant%20%28D4%29%2C%2025%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Antiseptic disinfectant",
+                    "code": "D1",
                     "size": "5 L",
-                    "code": "D1",
-                    "category": "Disinfectant",
                     "sizeGroup": "5",
+                    "category": "Disinfectant",
                     "image": "/brands/cleany-genie/cg_antiseptic_disinfectant_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Antiseptic%20disinfectant%20%28D1%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Antiseptic disinfectant",
-                    "size": "20 L",
                     "code": "D1",
-                    "category": "Disinfectant",
+                    "size": "20 L",
                     "sizeGroup": "jerrycan",
+                    "category": "Disinfectant",
                     "image": "/brands/cleany-genie/cg_antiseptic_disinfectant_20_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Antiseptic%20disinfectant%20%28D1%29%2C%2020%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Antiseptic disinfectant spray",
-                    "size": "750 ml",
                     "code": "",
-                    "category": "Disinfectant",
+                    "size": "750 ml",
                     "sizeGroup": "small",
+                    "category": "Disinfectant",
                     "image": "/brands/cleany-genie/cg_antiseptic_disinfectant_spray_750_ml.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Antiseptic%20disinfectant%20spray%20%28%29%2C%20750%20ml",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Glass and surface cleaner",
-                    "size": "5 L",
                     "code": "M9",
-                    "category": "Surfaces",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Surfaces",
                     "image": "/brands/cleany-genie/cg_glass_and_surface_cleaner_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Glass%20and%20surface%20cleaner%20%28M9%29%2C%205%20L",
+                    "link": "#enquiry",
+                    "linkLabel": "Ask for pricing"
+                },
+                {
+                    "name": "All purpose cleaner, crisp lemon",
+                    "code": "M11",
+                    "size": "5 L",
+                    "sizeGroup": "5",
+                    "category": "Surfaces",
+                    "image": "/brands/cleany-genie/cg_all_purpose_cleaner_crisp_lemon_5_l.webp",
+                    "link": "#enquiry",
+                    "linkLabel": "Ask for pricing"
+                },
+                {
+                    "name": "All purpose cleaner, lavender pine",
+                    "code": "M11",
+                    "size": "5 L",
+                    "sizeGroup": "5",
+                    "category": "Surfaces",
+                    "image": "/brands/cleany-genie/cg_all_purpose_cleaner_lavender_pine_5_l.webp",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Wood surface cleaner",
-                    "size": "750 ml",
                     "code": "",
-                    "category": "Surfaces",
+                    "size": "750 ml",
                     "sizeGroup": "small",
+                    "category": "Surfaces",
                     "image": "/brands/cleany-genie/cg_wood_surface_cleaner_750_ml.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Wood%20surface%20cleaner%20%28%29%2C%20750%20ml",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Sprint flower cleaner deodoriser",
+                    "code": "M30",
                     "size": "1 L",
-                    "code": "M30",
-                    "category": "Surfaces",
                     "sizeGroup": "small",
+                    "category": "Surfaces",
                     "image": "/brands/cleany-genie/cg_sprint_flower_cleaner_deodoriser_1_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Sprint%20flower%20cleaner%20deodoriser%20%28M30%29%2C%201%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Sprint flower cleaner deodoriser",
+                    "code": "M30",
                     "size": "5 L",
-                    "code": "M30",
-                    "category": "Surfaces",
                     "sizeGroup": "5",
+                    "category": "Surfaces",
                     "image": "/brands/cleany-genie/cg_sprint_flower_cleaner_deodoriser_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Sprint%20flower%20cleaner%20deodoriser%20%28M30%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Sprint flower cleaner deodoriser",
-                    "size": "20 L",
                     "code": "M30",
-                    "category": "Surfaces",
+                    "size": "20 L",
                     "sizeGroup": "jerrycan",
+                    "category": "Surfaces",
                     "image": "/brands/cleany-genie/cg_sprint_flower_cleaner_deodoriser_20_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Sprint%20flower%20cleaner%20deodoriser%20%28M30%29%2C%2020%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Hand soap, velvet rose",
-                    "size": "5 L",
                     "code": "M1",
-                    "category": "Hand care",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Hand care",
                     "image": "/brands/cleany-genie/cg_hand_soap_velvet_rose_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Hand%20soap%2C%20velvet%20rose%20%28M1%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Hand soap, cool mint",
-                    "size": "5 L",
                     "code": "M1",
-                    "category": "Hand care",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Hand care",
                     "image": "/brands/cleany-genie/cg_hand_soap_cool_mint_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Hand%20soap%2C%20cool%20mint%20%28M1%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Hand soap, tropical fruit",
-                    "size": "5 L",
                     "code": "M1",
-                    "category": "Hand care",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Hand care",
                     "image": "/brands/cleany-genie/cg_hand_soap_tropical_fruit_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Hand%20soap%2C%20tropical%20fruit%20%28M1%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Liquid hand wash, lavender and white musk",
-                    "size": "500 ml",
                     "code": "",
-                    "category": "Hand care",
+                    "size": "500 ml",
                     "sizeGroup": "small",
+                    "category": "Hand care",
                     "image": "/brands/cleany-genie/cg_liquid_hand_wash_lavender_and_white_musk_500_ml.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Liquid%20hand%20wash%2C%20lavender%20and%20white%20musk%20%28%29%2C%20500%20ml",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Liquid hand wash, rose and sakura blossom",
-                    "size": "500 ml",
                     "code": "",
-                    "category": "Hand care",
+                    "size": "500 ml",
                     "sizeGroup": "small",
+                    "category": "Hand care",
                     "image": "/brands/cleany-genie/cg_liquid_hand_wash_rose_and_sakura_blossom_500_ml.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Liquid%20hand%20wash%2C%20rose%20and%20sakura%20blossom%20%28%29%2C%20500%20ml",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Liquid hand wash, white orchid",
-                    "size": "500 ml",
                     "code": "",
-                    "category": "Hand care",
+                    "size": "500 ml",
                     "sizeGroup": "small",
+                    "category": "Hand care",
                     "image": "/brands/cleany-genie/cg_liquid_hand_wash_white_orchid_500_ml.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Liquid%20hand%20wash%2C%20white%20orchid%20%28%29%2C%20500%20ml",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 },
                 {
                     "name": "Car wash shampoo",
-                    "size": "5 L",
                     "code": "M23",
-                    "category": "Car care",
+                    "size": "5 L",
                     "sizeGroup": "5",
+                    "category": "Car care",
                     "image": "/brands/cleany-genie/cg_car_wash_shampoo_5_l.webp",
-                    "link": "https://wa.me/971589661171?text=Hi%20Cleany%20Genie%2C%20please%20share%20pricing%20for%20Car%20wash%20shampoo%20%28M23%29%2C%205%20L",
+                    "link": "#enquiry",
                     "linkLabel": "Ask for pricing"
                 }
             ]
@@ -969,8 +971,9 @@
                     "title": "Order 25 L jerry cans for hotels, laundries and facilities",
                     "subtitle": "The same formulas as the 5 L packs in 25 L jerry cans, with contract pricing against your monthly use.",
                     "buttonLabel": "Get jerry can pricing",
-                    "buttonLink": "",
-                    "image": "/brands/cleany-genie/jerrycans-banner.webp"
+                    "buttonLink": "#enquiry",
+                    "image": "/brands/cleany-genie/jerrycans-design-desktop.webp",
+                    "mobileImage": "/brands/cleany-genie/jerrycans-design-mobile.webp"
                 }
             ]
         },
@@ -1011,25 +1014,6 @@
                 {
                     "title": "Reseller terms",
                     "text": "Separate pricing for distributors and retailers."
-                }
-            ]
-        },
-        {
-            "id": "trial-kit",
-            "type": "banners",
-            "visible": true,
-            "background": "white",
-            "padding": "compact",
-            "align": "left",
-            "inMenu": "no",
-            "layout": "split",
-            "items": [
-                {
-                    "title": "Testing Cleany Genie on site?",
-                    "subtitle": "Request 5 L trial packs for your housekeeping, kitchen or laundry team before ordering 25 L jerry cans.",
-                    "buttonLabel": "Request trial packs",
-                    "buttonLink": "#enquiry",
-                    "image": "/brands/cleany-genie/product-banners/detergent-banner.webp"
                 }
             ]
         },

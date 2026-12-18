@@ -1,4 +1,19 @@
+import { Archivo, Tajawal } from 'next/font/google';
 import './site.css';
+
+const archivo = Archivo({
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
+  variable: '--font-archivo',
+  display: 'swap',
+});
+
+const tajawal = Tajawal({
+  subsets: ['arabic', 'latin'],
+  weight: ['500', '700'],
+  variable: '--font-tajawal',
+  display: 'swap',
+});
 
 const baseUrl =
   process.env.NEXT_PUBLIC_SITE_URL ||
@@ -13,11 +28,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      </head>
+    <html lang="en" className={`${archivo.variable} ${tajawal.variable}`}>
       <body>{children}</body>
     </html>
   );
